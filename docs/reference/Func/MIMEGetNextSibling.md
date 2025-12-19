@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetNextSibling - Get the next MIME entity at the current 'level'; e.g., the next alternative within a multipart/alternative.
 ---
 ```

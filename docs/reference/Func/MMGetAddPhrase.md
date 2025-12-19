@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetAddPhrase - get Conversion Controls 'add phrase' setting
 ---
 ```

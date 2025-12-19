@@ -1,4 +1,4 @@
-##### Function : Hotspot
+##### Function Group : Hotspot
 ##### NSFHotSpotSign - Sign the source and object code associated with a hotspot on a document.
 ---
 ```

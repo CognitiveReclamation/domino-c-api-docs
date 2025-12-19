@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### SCHED_ATTR_TYPE - Check schedule attributes.
 ---
 ```

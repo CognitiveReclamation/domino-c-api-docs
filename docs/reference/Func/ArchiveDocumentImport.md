@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveDocumentImport - Creates an ArchiveDocument from a previously exported stream.
 ---
 ```

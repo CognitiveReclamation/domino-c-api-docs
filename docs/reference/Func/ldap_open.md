@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_open - Initialize a session with an LDAP server.
 ---
 ```

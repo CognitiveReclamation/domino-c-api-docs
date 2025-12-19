@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbHasProfileNoteChanged - Determine whether a profile note has been modified since a given time. 
 ---
 ```

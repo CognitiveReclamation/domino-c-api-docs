@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_first_entry - Retrieve the first entry from a search result chain.
 ---
 ```

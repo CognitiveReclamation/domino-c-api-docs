@@ -1,4 +1,4 @@
-##### Function : Composite Data
+##### Function Group : Composite Data
 ##### EnumCompositeFile - Call action routine for each Composite Data record in a file.
 ---
 ```

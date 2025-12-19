@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLSetReferenceText - Set reference text to the HTML converter
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetOpenDatabaseID - Get a unique ID for an open database.
 ---
 ```

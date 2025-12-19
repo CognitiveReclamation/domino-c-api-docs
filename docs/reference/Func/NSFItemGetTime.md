@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemGetTime - Get the value of TYPE_TIME Item.
 ---
 ```

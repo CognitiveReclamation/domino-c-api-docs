@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailFindNextHopToDomainExt - Find next hop to the destination domain, with additional options.
 ---
 ```

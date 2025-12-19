@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesTerm - Domino and Notes runtime shutdown routine.
 ---
 ```

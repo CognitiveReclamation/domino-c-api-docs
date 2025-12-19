@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableCopy - Copies an ID Table.
 ---
 ```

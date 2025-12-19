@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### DXLExportIDTable - DXL export ID Table
 ---
 ```

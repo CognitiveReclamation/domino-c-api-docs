@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteHasObjects - Returns TRUE if note contains any object items. FALSE otherwise.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogCloseEntry - Deallocates an unwanted log entry.
 ---
 ```

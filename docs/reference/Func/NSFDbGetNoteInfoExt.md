@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetNoteInfoExt - Get the note's the Originator ID (OID) structure, the time and date the note was last modified, the NOTE_CLASS_xxx, the time and date it was added to the database, the number of response documents and its parent's NoteID. 
 
 ---

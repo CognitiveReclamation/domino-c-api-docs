@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLSetFlags - Set flags that apply to the entire ACL
 ---
 ```

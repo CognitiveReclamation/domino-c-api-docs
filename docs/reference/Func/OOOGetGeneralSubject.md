@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOGetGeneralSubject - This function gets general subject messages
 ---
 ```

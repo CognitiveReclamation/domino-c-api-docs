@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemGetTextListEntry - Get an entry from a TYPE_TEXT_LIST Item.
 ---
 ```

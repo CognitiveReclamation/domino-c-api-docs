@@ -1,4 +1,4 @@
-##### Function : encryption
+##### Function Group : encryption
 ##### NSFNoteCipherExtractWithCallback - Extract a file with a user defined call back function.
 ---
 ```

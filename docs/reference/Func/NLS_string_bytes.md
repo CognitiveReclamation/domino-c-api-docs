@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_string_bytes - Returns the number of bytes in a string.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Recovery
+##### Function Group : Recovery
 ##### SECExtractRecoveryPassword - Extract password from a backup ID file
 ---
 ```

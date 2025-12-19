@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveDocumentDestroy - Frees memory associated with an archive document.
 ---
 ```

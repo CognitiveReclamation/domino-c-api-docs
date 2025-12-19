@@ -1,4 +1,4 @@
-##### Function : Canonical Format Conversion
+##### Function Group : Canonical Format Conversion
 ##### odsmacro - Define ODS conversion symbol.
 ---
 ```

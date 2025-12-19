@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeDateCollate - Compares two binary TIMEDATE values.
 ---
 ```

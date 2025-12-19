@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailBroadcastNewMail - Broadcasts a new mail datagram to client workstations.
 ---
 ```

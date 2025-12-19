@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### OSPreemptOccasionally - Cause a server add-in task to give up control.
 ---
 ```

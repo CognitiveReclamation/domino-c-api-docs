@@ -1,4 +1,4 @@
-##### Function : Replication
+##### Function Group : Replication
 ##### ReplicateWithServerExt - Enhanced function to replicate with a server from a local system.
 ---
 ```

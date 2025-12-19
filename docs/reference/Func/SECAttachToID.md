@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECAttachToID - Bind a sub-process to the current ID file.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_get_dn - Retrieve the name of an entry.
 ---
 ```

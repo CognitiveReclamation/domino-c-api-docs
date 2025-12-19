@@ -1,4 +1,4 @@
-##### Function : OS Blocks
+##### Function Group : OS Blocks
 ##### OSSwitchBlock - Switch pointer from one memory block to another.
 ---
 ```

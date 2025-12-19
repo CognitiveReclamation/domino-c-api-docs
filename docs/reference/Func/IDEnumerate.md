@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDEnumerate - Calls action routine for each ID in an ID Table.
 ---
 ```

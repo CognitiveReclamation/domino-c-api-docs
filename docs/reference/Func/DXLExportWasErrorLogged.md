@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### DXLExportWasErrorLogged - Test for error logged during DXL Export
 ---
 ```

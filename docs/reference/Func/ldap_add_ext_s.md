@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_add_ext_s - Initiate a synchronous ldap add operation with controls.
 ---
 ```

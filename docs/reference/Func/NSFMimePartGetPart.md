@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartGetPart - returns the MIME_PART ODS structure for a given TYPE_MIME_PART item.
 ---
 ```

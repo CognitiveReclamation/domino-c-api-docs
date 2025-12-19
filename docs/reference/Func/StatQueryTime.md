@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### StatQueryTime - Returns the specified statistic in a formatted statistics buffer.
 ---
 ```

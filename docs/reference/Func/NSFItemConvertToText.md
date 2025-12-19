@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemConvertToText - Given an item name, convert its value to text.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearItalic - Turns off the ITALIC attribute in the specified FONTID.
 ---
 ```

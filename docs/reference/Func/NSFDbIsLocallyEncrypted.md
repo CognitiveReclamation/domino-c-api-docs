@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbIsLocallyEncrypted - Check to see if database is locally encrypted.
 ---
 ```

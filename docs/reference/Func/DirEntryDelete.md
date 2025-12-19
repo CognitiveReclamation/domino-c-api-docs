@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirEntryDelete - Helper functions for the DirModify fields of the DirEntry. 
 ---
 ```

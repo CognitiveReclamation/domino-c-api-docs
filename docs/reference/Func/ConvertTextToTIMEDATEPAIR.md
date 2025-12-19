@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### ConvertTextToTIMEDATEPAIR - Convert character time/date pair to TIMEDATE_PAIR.
 ---
 ```

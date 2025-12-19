@@ -1,4 +1,4 @@
-##### Function : OS Library
+##### Function Group : OS Library
 ##### OSLoadLibrary - Load a library module and get the main entry point function
 ---
 ```

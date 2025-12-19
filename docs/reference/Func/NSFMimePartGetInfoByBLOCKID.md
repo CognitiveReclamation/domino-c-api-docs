@@ -1,4 +1,4 @@
-##### Function : Mail
+##### Function Group : Mail
 ##### NSFMimePartGetInfoByBLOCKID - given its BLOCKID, get information about a MIME part item.
 ---
 ```

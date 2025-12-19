@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDB2DeleteUsernamePW - Remove a user's DB2 username and password.
 ---
 ```

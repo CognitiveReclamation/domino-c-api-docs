@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupGetChangeInfoSize - Get size of the backup change information.
 ---
 ```

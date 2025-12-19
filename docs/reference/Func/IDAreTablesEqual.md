@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDAreTablesEqual - Determine whether two ID Tables contain the same contents.
 ---
 ```

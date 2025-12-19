@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveExportDatabase - Exports a set of documents from a database to user supplied callbacks. 
 ---
 ```

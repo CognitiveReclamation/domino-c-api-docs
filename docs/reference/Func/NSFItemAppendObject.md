@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemAppendObject - Add an object item (field of type TYPE_OBJECT) to a note.
 ---
 ```

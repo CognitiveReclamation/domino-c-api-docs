@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailAddRecipientsItem - Adds a Recipients item to an open message.
 ---
 ```

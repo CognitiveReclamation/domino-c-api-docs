@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_unload_charset - Unloads a character set.
 ---
 ```

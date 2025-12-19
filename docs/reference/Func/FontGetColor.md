@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontGetColor - Returns the value of the FONTID's Color byte.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Billing
+##### Function Group : Billing
 ##### BillingWrite - Writes a Billing message record
 ---
 ```

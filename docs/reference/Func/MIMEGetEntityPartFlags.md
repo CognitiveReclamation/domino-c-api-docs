@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetEntityPartFlags - get the MIME_PART_xxx flags for the input entity.
 ---
 ```

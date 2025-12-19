@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGGetIDInfo - Obtain information about an ID file
 ---
 ```

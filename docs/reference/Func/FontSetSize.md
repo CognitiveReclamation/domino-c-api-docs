@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetSize - Sets the FONTID's PointSize byte to the specified value.
 ---
 ```

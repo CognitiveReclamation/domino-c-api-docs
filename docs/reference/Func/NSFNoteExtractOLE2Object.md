@@ -1,4 +1,4 @@
-##### Function : OLE
+##### Function Group : OLE
 ##### NSFNoteExtractOLE2Object - Create a copy of an OLE2 object structured storage file, serialized to an On-disk file.
 ---
 ```

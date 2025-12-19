@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteComputeWithForm - Validate the note against the form.
 ---
 ```

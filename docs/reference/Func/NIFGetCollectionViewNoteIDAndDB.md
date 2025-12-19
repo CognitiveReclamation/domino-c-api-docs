@@ -1,4 +1,4 @@
-##### Function : NIF
+##### Function Group : NIF
 ##### NIFGetCollectionViewNoteIDAndDB - Gets NoteID and DB handle of the given view note collection.
 ---
 ```

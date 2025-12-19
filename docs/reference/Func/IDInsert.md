@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDInsert - Inserts a note ID into an ID Table.
 ---
 ```

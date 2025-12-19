@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### REPL_SET_PRIORITY - Set the replication priority value.
 ---
 ```

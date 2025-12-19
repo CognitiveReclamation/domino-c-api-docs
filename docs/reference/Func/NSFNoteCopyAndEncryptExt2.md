@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteCopyAndEncryptExt2 - Copies and encrypts (seals) a note.
 ---
 ```

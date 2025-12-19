@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_isleadbyte - Tests if a byte is the leading byte in a multibyte character.
 ---
 ```

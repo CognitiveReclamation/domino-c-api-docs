@@ -1,4 +1,4 @@
-##### Function : Profile Document
+##### Function Group : Profile Document
 ##### SECExtractIdFileFromDB - Extract an ID file from a profile note.
 ---
 ```

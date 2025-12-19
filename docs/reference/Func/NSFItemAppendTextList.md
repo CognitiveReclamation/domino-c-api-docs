@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemAppendTextList - Add an entry to a TYPE_TEXT_LIST item in a note.
 ---
 ```

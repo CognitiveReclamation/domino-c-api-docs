@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFComputeStop - Terminate evaluation of a formula.
 ---
 ```

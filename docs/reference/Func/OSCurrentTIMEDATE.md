@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### OSCurrentTIMEDATE - Gets the system time/date.
 ---
 ```

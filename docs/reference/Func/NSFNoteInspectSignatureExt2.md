@@ -1,4 +1,4 @@
-##### Function : Security
+##### Function Group : Security
 ##### NSFNoteInspectSignatureExt2 - Verify the signature on a note.
 ---
 ```

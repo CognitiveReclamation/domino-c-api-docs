@@ -1,4 +1,4 @@
-##### Function : Server
+##### Function Group : Server
 ##### NSFRemoteConsole - Issues a console command to a server.
 ---
 ```

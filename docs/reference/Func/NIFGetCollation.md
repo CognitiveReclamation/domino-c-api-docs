@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFGetCollation - Get current collation for a collection.
 ---
 ```

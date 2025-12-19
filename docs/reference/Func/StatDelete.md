@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### StatDelete - Deletes all occurrences of a statistic.
 ---
 ```

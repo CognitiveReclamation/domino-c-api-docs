@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxSearchPersonsByName - Get one or more person entries by name.
 ---
 ```

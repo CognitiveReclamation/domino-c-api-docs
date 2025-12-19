@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSGetGroupInformation - Get group information for display.
 ---
 ```

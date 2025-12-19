@@ -1,4 +1,4 @@
-##### Function : ASP
+##### Function Group : ASP
 ##### VDirContextInit - Scope lookups in $Users by organization name (ASP enabled configurations only).
 ---
 ```

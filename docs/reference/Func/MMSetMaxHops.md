@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetMaxHops - set Conversion Controls 'maximum number of hops' setting
 ---
 ```

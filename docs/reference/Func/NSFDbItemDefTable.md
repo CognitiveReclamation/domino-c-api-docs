@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbItemDefTable - Get the database's Item Definition Table.
 ---
 ```

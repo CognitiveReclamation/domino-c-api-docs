@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLDeleteEntry - Deletes an entry from an access control list.
 ---
 ```

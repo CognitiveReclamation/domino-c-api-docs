@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetFaceID - Sets the FONTID's Face byte to the typeface specified in the faceid argument.
 ---
 ```

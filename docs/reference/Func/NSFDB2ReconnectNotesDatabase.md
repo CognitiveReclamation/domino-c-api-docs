@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFDB2ReconnectNotesDatabase - Make sure that Domino can access NSFDB2 data for FullPath or rename the NSFDB2 database within the Domino server 
 ---
 ```

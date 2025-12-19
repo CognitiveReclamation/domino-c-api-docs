@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLGetReference - Get reference from the HTML converter
 ---
 ```

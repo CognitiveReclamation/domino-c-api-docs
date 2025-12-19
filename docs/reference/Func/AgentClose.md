@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentClose - Close an open Agent.
 ---
 ```

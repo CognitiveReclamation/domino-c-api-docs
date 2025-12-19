@@ -1,4 +1,4 @@
-##### Function : Network Send and Receive
+##### Function Group : Network Send and Receive
 ##### NetLink - Creates a network link to a remote system.
 ---
 ```

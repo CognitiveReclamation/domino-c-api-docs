@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### VARARG_COPY -  Copy a variable argument list.
 ---
 ```

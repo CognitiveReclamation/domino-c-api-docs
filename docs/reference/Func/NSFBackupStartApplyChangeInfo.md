@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupStartApplyChangeInfo - Initiate application of the backup change information.
 ---
 ```

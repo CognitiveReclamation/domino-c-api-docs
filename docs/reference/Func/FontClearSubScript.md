@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearSubScript - Turns off the SUBSCRIPT attribute in the specified FONTID
 ---
 ```

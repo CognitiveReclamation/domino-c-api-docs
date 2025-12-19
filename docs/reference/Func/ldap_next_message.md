@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_next_message - Get the next message in the list of messages.
 ---
 ```

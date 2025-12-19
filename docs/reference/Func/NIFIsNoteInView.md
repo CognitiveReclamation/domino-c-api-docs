@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### NIFIsNoteInView - Check whether a note ID is in a given view.
 ---
 ```

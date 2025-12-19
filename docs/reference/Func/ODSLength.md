@@ -1,4 +1,4 @@
-##### Function : Canonical Format Conversion
+##### Function Group : Canonical Format Conversion
 ##### ODSLength - Get the length of a data structure in Domino canonical format
 ---
 ```

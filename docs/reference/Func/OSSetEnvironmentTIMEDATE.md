@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSSetEnvironmentTIMEDATE - Set a given environment variable to a provided TIMEDATE value.
 ---
 ```

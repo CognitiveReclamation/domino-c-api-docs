@@ -1,4 +1,4 @@
-##### Function : NIF
+##### Function Group : NIF
 ##### NIFFindByKeyExtended4 - Identical to NIFFindByKeyExtended3 with the addition of an associated timer for search operation (avoids hanging the collection).
 ---
 ```

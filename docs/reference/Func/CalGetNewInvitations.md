@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalGetNewInvitations - Retrieve invitations in a mailfile that have not yet been responded to.  This returns the number of new invitations as well as optional NOTEID and/or UNID lists.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVSetSimpleViewShowOnlySummarized - Sets the EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_ONLY_SUMMARIZED flag.
 ---
 ```

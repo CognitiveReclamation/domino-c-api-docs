@@ -1,4 +1,4 @@
-##### Function : Database 
+##### Function Group : Database 
 ##### NIFReadEntriesExt - Read view entries and their data.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFGetChangedDBs - Get the changed databases that have occurred on the server since SinceTime
 ---
 ```

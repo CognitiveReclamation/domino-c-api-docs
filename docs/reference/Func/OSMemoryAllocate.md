@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemoryAllocate - Allocate a block of memory - returns MEMHANDLE
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveDocumentGetText - Converts an item in an archive document to text.
 ---
 ```

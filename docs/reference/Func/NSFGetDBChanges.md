@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFGetDBChanges - Get the database changes that have occurred on the server since SinceTime
 ---
 ```

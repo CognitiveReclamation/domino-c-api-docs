@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageType - Returns the type of an open message.
 ---
 ```

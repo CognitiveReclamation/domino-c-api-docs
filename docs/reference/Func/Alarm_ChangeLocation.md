@@ -1,4 +1,4 @@
-##### Function : Alarms
+##### Function Group : Alarms
 ##### Alarm_ChangeLocation - Reread location for the new user.
 ---
 ```

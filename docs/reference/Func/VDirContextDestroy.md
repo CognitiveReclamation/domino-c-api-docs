@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### VDirContextDestroy - Free memory allocated by VDirContextInit (ASP enabled configurations only).
 ---
 ```

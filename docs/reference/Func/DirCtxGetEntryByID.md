@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxGetEntryByID - Get the requested items for the entry specified by entryId. 
 ---
 ```

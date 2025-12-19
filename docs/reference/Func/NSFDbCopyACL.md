@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCopyACL - Copy a database's ACL to another database.
 ---
 ```

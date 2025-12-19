@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbPathGet - Given a database handle, get the file name string.
 ---
 ```

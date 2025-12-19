@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_msgfree - Free each message in the result chain.
 ---
 ```

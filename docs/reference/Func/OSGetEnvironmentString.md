@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSGetEnvironmentString - Gets the string value of an environment variable.
 ---
 ```

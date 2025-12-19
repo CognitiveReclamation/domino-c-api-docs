@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### SchContainer_GetFirstSchedule - Get first schedule object in a container.
 ---
 ```

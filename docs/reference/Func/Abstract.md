@@ -1,4 +1,4 @@
-##### Function : Abstract
+##### Function Group : Abstract
 ##### Abstract - Generate automated abstract of text
 ---
 ```

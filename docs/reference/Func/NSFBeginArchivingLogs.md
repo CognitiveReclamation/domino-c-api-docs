@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBeginArchivingLogs - Initiate the archiving of transactional logs.
 ---
 ```

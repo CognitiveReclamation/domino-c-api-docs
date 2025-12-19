@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveRestoreDocumentToNote - Returns an exported notes document to an open note.
 ---
 ```

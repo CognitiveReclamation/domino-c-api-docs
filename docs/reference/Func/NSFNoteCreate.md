@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteCreate - Creates a new in-memory note.
 ---
 ```

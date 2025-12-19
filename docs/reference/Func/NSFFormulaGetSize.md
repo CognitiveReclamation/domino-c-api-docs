@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFFormulaGetSize - Computes the length of a compiled formula.
 ---
 ```

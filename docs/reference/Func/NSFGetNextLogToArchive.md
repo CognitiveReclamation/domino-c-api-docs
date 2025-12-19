@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFGetNextLogToArchive - Get the next log file waiting to be archived.
 ---
 ```

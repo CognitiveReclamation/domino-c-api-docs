@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCreateWithUserNameList - Creates a new Domino database with user name list.
 ---
 ```

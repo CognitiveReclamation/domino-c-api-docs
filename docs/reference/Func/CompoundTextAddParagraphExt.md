@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextAddParagraphExt - Writes a paragraph of text to a CompoundText context.
 ---
 ```

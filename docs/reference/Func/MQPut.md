@@ -1,4 +1,4 @@
-##### Function : Message Queues
+##### Function Group : Message Queues
 ##### MQPut - Adds a message to the specified message queue.
 ---
 ```

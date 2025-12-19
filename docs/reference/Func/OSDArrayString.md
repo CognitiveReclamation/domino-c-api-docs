@@ -1,4 +1,4 @@
-##### Function : Dynamic Array
+##### Function Group : Dynamic Array
 ##### OSDArrayString - Return pointer to packed string.
 ---
 ```

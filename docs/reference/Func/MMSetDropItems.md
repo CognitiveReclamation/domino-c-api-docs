@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetDropItems - set Conversion Controls 'drop items setting' setting.
 ---
 ```

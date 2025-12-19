@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECHashPassword - Returns the more secure digest, given an unencoded password. 
 ---
 ```

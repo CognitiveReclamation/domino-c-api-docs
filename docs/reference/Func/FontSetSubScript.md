@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetSubScript - Turns on the SUBSCRIPT attribute in the specified FONTID.
 ---
 ```

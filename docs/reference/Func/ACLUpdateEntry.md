@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLUpdateEntry - Updates an entry in an access control list.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailExpandNames - Expands all groups in a recipient text list.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Progress
+##### Function Group : Progress
 ##### NEMProgressSetText - set the text for the progress dialog
 
 ---

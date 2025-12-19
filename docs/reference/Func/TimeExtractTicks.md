@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeExtractTicks - Extracts the number of ticks since GMT midnight from a TIMEDATE value.
 ---
 ```

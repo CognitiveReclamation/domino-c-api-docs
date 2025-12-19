@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBringDatabaseOnline - Bring an offline database online.
 ---
 ```

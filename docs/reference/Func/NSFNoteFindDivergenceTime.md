@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteFindDivergenceTime - Find when two notes were last in synch.
 ---
 ```

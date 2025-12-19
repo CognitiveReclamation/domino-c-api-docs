@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalReadRange - Return data for all entries that begin within a specified date range.
 ---
 ```

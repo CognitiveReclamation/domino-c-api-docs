@@ -1,4 +1,4 @@
-##### Function : File Attachment
+##### Function Group : File Attachment
 ##### NSFNoteExtractFileExt - Extract a file from an item in a note.
 ---
 ```

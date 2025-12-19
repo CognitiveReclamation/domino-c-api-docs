@@ -1,4 +1,4 @@
-##### Function : OS Blocks
+##### Function Group : OS Blocks
 ##### OSUnlockBlock - Unlock a BLOCKID memory block.
 ---
 ```

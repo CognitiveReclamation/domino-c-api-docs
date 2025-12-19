@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxGetDirectoryServer - Gets the name of the Domino server to perform directory operations on
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Events
+##### Function Group : Events
 ##### EventDeregisterEventRequest - Discontinue notification of particular events.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : OS File
+##### Function Group : OS File
 ##### OSGetSharedDataDirectory - If a shared data directory is used, get its path.
 ---
 ```

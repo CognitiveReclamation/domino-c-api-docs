@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### XSLTAddParameter - Set XSLT parameter value(s)
 ---
 ```

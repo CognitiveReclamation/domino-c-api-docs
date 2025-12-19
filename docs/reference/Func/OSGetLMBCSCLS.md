@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### OSGetLMBCSCLS - Returns an NLS_INFO struct containing information about the default LMBCS character set.
 ---
 ```

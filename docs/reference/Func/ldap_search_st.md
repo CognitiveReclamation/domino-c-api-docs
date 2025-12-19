@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_search_st - Synchronous timed search of the LDAP directory.
 ---
 ```

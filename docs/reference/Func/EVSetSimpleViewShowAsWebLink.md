@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVSetSimpleViewShowAsWebLink - Sets the EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_AS_WEB_LINK flag.
 ---
 ```

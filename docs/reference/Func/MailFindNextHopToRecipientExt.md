@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailFindNextHopToRecipientExt - Find next hop to the specified recipient, with additional options.
 ---
 ```

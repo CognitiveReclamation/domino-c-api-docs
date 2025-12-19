@@ -1,4 +1,4 @@
-##### Function : Notes/FX data
+##### Function Group : Notes/FX data
 ##### NIFCollectionUpToDate - Check whether a collection is up to date.
 ---
 ```

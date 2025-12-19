@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetStyle - Sets the FONTID's Attrib byte as specified in the styleid argument.
 ---
 ```

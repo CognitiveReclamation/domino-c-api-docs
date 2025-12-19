@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSAdvancedDlg - Description of dialog displayed when the "Advanced" button is pushed.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveRestoreDocument - Restores a note back to the specified database.
 ---
 ```

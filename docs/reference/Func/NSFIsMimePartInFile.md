@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFIsMimePartInFile - Checks to see if the given MIME part's content is in a file.
 ---
 ```

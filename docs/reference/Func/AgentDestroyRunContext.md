@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentDestroyRunContext - Free the Agent run-time context.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInFormatErrorText - Format an error string.
 ---
 ```

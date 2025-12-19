@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesTermThread - Thread shutdown routine.
 ---
 ```

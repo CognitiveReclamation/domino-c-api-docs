@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogOpenActivityStream - Open a stream for activity logging
 ---
 ```

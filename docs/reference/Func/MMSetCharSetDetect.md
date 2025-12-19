@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetCharSetDetect - set Conversion Controls 'character set detect' setting
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : TIMEDATE
+##### Function Group : TIMEDATE
 ##### ConvertTIMEDATEtoRFC3339Date - Converts a time/date string of Notes TimeDate format to RFC3339 format. 
 ---
 ```

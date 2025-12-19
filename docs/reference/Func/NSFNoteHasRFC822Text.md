@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFNoteHasRFC822Text - Check to see if the given note has any items of TYPE_RFC822_TEXT.
 ---
 ```

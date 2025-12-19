@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogEvent - Log an AddIn event in the Domino Server or Notes client log database.
 ---
 ```

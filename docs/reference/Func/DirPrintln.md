@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirPrintln - A DIRPRINTLN_PROC that writes a line(s) to the Notes/Domino console via xprintf(). 
 ---
 ```

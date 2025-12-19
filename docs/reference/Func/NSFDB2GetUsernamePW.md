@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDB2GetUsernamePW - Get a user's DB2 username and password.
 ---
 ```

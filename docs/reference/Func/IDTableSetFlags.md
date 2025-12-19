@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableSetFlags - Sets the Flag information of an ID Table.
 ---
 ```

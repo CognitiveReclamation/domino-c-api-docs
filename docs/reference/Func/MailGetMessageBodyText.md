@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageBodyText - Converts message body item(s) to a file of text strings.
 ---
 ```

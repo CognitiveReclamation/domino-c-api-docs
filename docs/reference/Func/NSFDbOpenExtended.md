@@ -1,4 +1,4 @@
-##### Function : Clusters
+##### Function Group : Clusters
 ##### NSFDbOpenExtended - Open database or database template with additional options.
 ---
 ```

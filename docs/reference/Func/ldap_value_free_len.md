@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_value_free_len - Free the values retrieved by ldap_get_values_len.
 ---
 ```

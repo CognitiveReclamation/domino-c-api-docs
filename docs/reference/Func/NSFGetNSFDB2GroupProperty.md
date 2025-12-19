@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFGetNSFDB2GroupProperty -  Retrieve DB2-related information about a Domino server
 ---
 ```

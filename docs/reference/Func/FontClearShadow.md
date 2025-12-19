@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearShadow - Turns off the SHADOW attribute in the specified FONTID.
 ---
 ```

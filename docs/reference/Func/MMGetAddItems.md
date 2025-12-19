@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetAddItems - get Conversion Controls 'add items' setting
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : OS Program
+##### Function Group : OS Program
 ##### OSLoadProgram - Load and execute an external Program.
 ---
 ```

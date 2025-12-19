@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailLogEventText - Add an event to the mail logs using a character string.
 ---
 ```

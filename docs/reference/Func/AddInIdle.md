@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInIdle - Yield processor and check if termination required.
 ---
 ```

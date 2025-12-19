@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetSkipX - get Conversion Controls 'skip X-Notes-Item headers' setting.
 ---
 ```

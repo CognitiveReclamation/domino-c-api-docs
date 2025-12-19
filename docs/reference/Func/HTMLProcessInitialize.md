@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLProcessInitialize - Initializes the HTML API process-wide resources.
 ---
 ```

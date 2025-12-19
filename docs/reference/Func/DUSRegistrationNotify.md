@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSRegistrationNotify - Notify registration is about to begin or is complete.
 ---
 ```

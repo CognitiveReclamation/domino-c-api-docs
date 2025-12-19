@@ -1,4 +1,4 @@
-##### Function : User
+##### Function Group : User
 ##### SECKFMGetUserName - Get current Username.
 ---
 ```

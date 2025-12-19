@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirEntryItemDelete - Delete an item and all its values from an entry. 
 ---
 ```

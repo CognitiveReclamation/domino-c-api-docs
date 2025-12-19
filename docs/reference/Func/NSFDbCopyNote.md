@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCopyNote - Copy a single note from one database to another.
 ---
 ```

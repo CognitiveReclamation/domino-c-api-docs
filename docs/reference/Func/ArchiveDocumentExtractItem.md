@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveDocumentExtractItem - Removes an item from an ArchiveDocument and returns the value to the caller.
 ---
 ```

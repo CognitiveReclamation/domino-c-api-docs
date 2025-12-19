@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEStreamItemize - Parse a MIME stream to create a Notes/Domino MIME format document.
 ---
 ```

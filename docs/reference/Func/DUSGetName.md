@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSGetName - Provide UI string immediately after the DUS dll is loaded.
 ---
 ```

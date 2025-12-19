@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbQuotaSetExt - Set Database Quotas
 ---
 ```

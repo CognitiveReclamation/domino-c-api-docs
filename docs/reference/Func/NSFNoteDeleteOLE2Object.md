@@ -1,4 +1,4 @@
-##### Function : OLE
+##### Function Group : OLE
 ##### NSFNoteDeleteOLE2Object - Delete an OLE2 structured storage object.
 ---
 ```

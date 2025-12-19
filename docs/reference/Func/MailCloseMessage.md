@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailCloseMessage - Frees the in-memory copy of a message.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextClose - Closes a CompoundText context.
 ---
 ```

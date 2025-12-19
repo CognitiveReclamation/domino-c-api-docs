@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetSuperScript - Turns on the SUPERSCRIPT attribute in the specified FONTID.
 ---
 ```

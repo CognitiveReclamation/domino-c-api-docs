@@ -1,4 +1,4 @@
-##### Function : Profile Document
+##### Function Group : Profile Document
 ##### NSFProfileOpen - Open a profile document.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbMajorMinorVersionGet - Get the major and minor version numbers for an open database.
 ---
 ```

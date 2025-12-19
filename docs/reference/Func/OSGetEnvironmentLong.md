@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSGetEnvironmentLong - Return "long" value of an environment variable.
 ---
 ```

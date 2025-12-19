@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDScan - Sequentially return each ID in an ID Table.
 ---
 ```

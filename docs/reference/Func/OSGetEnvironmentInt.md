@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSGetEnvironmentInt - Return integer value of an environment variable.
 ---
 ```

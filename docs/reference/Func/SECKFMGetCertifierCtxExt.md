@@ -1,4 +1,4 @@
-##### Function : certifier
+##### Function Group : certifier
 ##### SECKFMGetCertifierCtxExt - Get certifier context
 ---
 ```

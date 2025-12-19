@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_get_entry_controls - Extract LDAP controls from an entry.
 ---
 ```

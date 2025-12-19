@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqRenameExt - Create a "Rename Person in Address Book" request.
 ---
 ```

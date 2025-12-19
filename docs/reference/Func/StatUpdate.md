@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### StatUpdate - Updates a statistic's value.
 ---
 ```

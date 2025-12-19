@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_next_entry - Retrieve the next entry from a search result chain.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalGetUIDfromUNID - This is a convinience method that returns a UID from a UNID.
 ---
 ```

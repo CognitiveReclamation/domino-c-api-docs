@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetNoteInfo - Get  information from a note's on-disk header.
 ---
 ```

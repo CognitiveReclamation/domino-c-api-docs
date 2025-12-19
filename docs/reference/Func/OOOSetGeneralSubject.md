@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOSetGeneralSubject - This function sets general subject messages.
 ---
 ```

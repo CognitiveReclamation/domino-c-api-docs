@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeLocalToGM - Uses integer members of TIME to create TIMEDATE.
 ---
 ```

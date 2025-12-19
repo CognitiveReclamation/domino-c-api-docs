@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemTextEqual - Test if item text is equal to a given text string.
 ---
 ```

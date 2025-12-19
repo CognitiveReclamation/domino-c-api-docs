@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOGetGeneralMessage - This function gets general message messages
 ---
 ```

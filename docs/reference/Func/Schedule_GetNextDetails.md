@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### Schedule_GetNextDetails - Returns a handle to the next detail object for the schedule.
 ---
 ```

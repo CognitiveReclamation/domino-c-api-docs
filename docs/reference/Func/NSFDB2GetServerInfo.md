@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDB2GetServerInfo - Gets the DB2-related information about a Domino server.
 ---
 ```

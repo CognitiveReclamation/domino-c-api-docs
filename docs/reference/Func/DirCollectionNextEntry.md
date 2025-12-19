@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### DirCollectionNextEntry - Find the next entry after the "current" entry in the hCollection collection. 
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### SECRefreshIdFile - Refresh an ID file.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_goto_next - Advances a string pointer past one character unless it's the termination character.
 ---
 ```

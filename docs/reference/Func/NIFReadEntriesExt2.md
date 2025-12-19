@@ -1,4 +1,4 @@
-##### Function : Database 
+##### Function Group : Database 
 ##### NIFReadEntriesExt2 - Read collection index information
 ---
 ```

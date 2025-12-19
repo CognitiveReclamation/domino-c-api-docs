@@ -1,4 +1,4 @@
-##### Function : Unread Notes
+##### Function Group : Unread Notes
 ##### NSFDbSetUnreadNoteTable - Store list of unread notes for user
 ---
 ```

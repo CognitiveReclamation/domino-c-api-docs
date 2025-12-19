@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### IntlTIMEDATECreateHandle - Create handle for International TIMEDATE functionality.
 ---
 ```

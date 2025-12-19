@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### NSFGetFolderChanges - Get the ID Tables of notes added to or removed from a folder.
 ---
 ```

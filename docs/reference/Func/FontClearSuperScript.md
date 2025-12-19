@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearSuperScript - Turns off the SUPERSCRIPT attribute in the specified FONTID
 ---
 ```

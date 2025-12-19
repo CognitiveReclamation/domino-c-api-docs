@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### BYTEMASK - Create a mask byte in a DWORD, to be used to reference the bytes in a FONTID.
 ---
 ```

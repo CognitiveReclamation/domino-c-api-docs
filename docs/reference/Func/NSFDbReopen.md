@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbReopen - Reopens a database and returns a handle in the caller's address space.
 ---
 ```

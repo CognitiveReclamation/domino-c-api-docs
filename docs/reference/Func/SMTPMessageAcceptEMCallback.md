@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### SMTPMessageAcceptEMCallback - Extension Manager callback for EM_SMTPMESSAGEACCEPT
 ---
 ```

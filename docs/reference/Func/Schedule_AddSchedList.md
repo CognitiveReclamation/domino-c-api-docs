@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### Schedule_AddSchedList - Add a SCHED_LIST entry
 ---
 ```

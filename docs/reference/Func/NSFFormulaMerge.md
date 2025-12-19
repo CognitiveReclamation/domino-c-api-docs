@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFFormulaMerge - Combines two compiled formulas into a single compiled formula.
 ---
 ```

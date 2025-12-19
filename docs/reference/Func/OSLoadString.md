@@ -1,4 +1,4 @@
-##### Function : OS Strings
+##### Function Group : OS Strings
 ##### OSLoadString - Load a string from a resource file.
 ---
 ```

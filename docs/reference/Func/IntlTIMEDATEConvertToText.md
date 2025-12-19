@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### IntlTIMEDATEConvertToText - Convert an International TIMDEDATE to text.
 ---
 ```

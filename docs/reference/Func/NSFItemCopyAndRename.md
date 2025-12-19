@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFItemCopyAndRename - Copy an item from one note to another note and rename it.
 ---
 ```

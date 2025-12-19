@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailResetAllDynamicCosts - Reset all dynamic costs.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemInfoNext - Get information about the next item in a note.
 ---
 ```

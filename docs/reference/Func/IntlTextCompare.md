@@ -1,4 +1,4 @@
-##### Function : International Character Manipulation
+##### Function Group : International Character Manipulation
 ##### IntlTextCompare - Compare strings using international collation rules.
 ---
 ```

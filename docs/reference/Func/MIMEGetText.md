@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetText - get the MIME text for a given item name.
 ---
 ```

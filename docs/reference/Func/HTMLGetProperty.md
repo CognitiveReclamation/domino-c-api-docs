@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLGetProperty - get rotuine for properties.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### FolderCopy - Copies a folder.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFGetLastModifiedTime - Get the collection modification sequence number.
 ---
 ```

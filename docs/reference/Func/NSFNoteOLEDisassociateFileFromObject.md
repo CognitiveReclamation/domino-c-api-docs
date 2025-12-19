@@ -1,4 +1,4 @@
-##### Function : OLE
+##### Function Group : OLE
 ##### NSFNoteOLEDisassociateFileFromObject - Disassociate an attachment ($FILE) from an OLE object.
 ---
 ```

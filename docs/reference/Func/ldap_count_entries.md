@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_count_entries - Get the number of entries contained in a chain of results.
 ---
 ```

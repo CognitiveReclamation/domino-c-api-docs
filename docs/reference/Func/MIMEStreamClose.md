@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEStreamClose - Close a MIME Stream for a MIME format note.
 ---
 ```

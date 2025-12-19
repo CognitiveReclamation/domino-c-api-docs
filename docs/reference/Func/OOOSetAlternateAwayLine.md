@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOSetAlternateAwayLine - This function sets the value the alternate first line.
 ---
 ```

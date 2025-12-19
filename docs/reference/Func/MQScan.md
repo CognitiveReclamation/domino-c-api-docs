@@ -1,4 +1,4 @@
-##### Function : Message Queues
+##### Function Group : Message Queues
 ##### MQScan - Call action routine for each message in a message queue.
 ---
 ```

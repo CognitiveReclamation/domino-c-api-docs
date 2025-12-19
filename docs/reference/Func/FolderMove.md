@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### FolderMove - Moves a folder under another folder.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### FolderDocRemoveAll - Removes all documents from a folder
 ---
 ```

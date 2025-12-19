@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityIsMultiPart - test input MIME entity to determine if it is a multipart content type.
 
 ---

@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableSize - Returns the size of the specified ID Table in bytes.
 ---
 ```

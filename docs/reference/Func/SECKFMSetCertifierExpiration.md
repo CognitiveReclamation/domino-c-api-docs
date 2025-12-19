@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECKFMSetCertifierExpiration - Set the certificate expiration date.
 ---
 ```

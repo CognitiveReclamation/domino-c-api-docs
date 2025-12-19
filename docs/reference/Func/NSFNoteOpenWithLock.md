@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteOpenWithLock - Lock a note.
 ---
 ```

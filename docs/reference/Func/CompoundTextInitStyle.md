@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextInitStyle - Initializes a COMPOUNDSTYLE structure.
 ---
 ```

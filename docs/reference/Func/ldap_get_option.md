@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_get_option - Used to get LDAP session preferences.
 ---
 ```

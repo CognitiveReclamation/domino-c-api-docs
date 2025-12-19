@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInLogError - Format and write error message to the log file (uses string resources).
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### SchSrvRetrieveExt - Retrieve a schedule - extended
 ---
 ```

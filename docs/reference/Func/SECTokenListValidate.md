@@ -1,4 +1,4 @@
-##### Function : SSO
+##### Function Group : SSO
 ##### SECTokenListValidate - Find the preferred token in the list and validate it
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Mail
+##### Function Group : Mail
 ##### SECGetSignerInfoFromMail - Enumerate the certificates out of a SMIME signature
 ---
 ```

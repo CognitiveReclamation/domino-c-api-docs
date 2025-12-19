@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFEndArchivingLogs - Terminate the archiving of transactional logs.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableReplaceExt - Replace an ID table with the contents of another ID table.
 ---
 ```

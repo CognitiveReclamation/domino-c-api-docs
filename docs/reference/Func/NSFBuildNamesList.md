@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### NSFBuildNamesList - Builds a NAMES_LIST structure.
 ---
 ```

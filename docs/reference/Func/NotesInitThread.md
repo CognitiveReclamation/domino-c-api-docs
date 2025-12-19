@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesInitThread - Thread initialization routine
 ---
 ```

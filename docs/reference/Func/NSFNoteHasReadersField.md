@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFNoteHasReadersField - Check whether a note has a readers field.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetMessageContentEncoding - Get Conversion Controls 'message content encoding' setting.
 ---
 ```

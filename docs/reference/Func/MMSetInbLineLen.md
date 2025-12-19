@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetInbLineLen - set Conversion Controls 'inbound line length' setting
 ---
 ```

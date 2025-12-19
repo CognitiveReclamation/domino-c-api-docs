@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### VARARG_DEREF - Deference elements of a variable argument list.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVIsSimpleViewShowNewMailAtTop - Returns TRUE if EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_NEWMAIL_AT_TOP flag is set, FALSE otherwise.
 ---
 ```

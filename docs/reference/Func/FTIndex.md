@@ -1,4 +1,4 @@
-##### Function : Full Text Search
+##### Function Group : Full Text Search
 ##### FTIndex - Indexes a local database for full text searching capabilities.
 ---
 ```

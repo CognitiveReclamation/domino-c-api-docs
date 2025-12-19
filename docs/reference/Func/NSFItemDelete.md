@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemDelete - Deletes an item from a note by name.
 ---
 ```

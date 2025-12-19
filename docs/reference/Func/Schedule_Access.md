@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### Schedule_Access - Get access to a schedule object.
 ---
 ```

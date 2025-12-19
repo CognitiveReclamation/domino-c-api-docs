@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_simple_bind_s - Initiate a synchronous simple bind operation
 ---
 ```

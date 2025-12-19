@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartAppendObjectToStream - Associates a named database object (i.e., a file attachment) with the given MIME part context.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSRetrieveUsersEx - Retrieve information about users in a group or in a filter search result.
 ---
 ```

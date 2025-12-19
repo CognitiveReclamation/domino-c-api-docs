@@ -1,4 +1,4 @@
-##### Function : Text List Manipulation
+##### Function Group : Text List Manipulation
 ##### ListGetText - Obtain a string from a text list.
 ---
 ```

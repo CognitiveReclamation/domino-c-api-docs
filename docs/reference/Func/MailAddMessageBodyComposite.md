@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailAddMessageBodyComposite - Adds a composite text body item(s) from a file to a message.
 ---
 ```

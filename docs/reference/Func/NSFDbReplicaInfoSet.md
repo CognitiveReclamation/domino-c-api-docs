@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbReplicaInfoSet - Set the database's DBREPLICAINFO structure.
 ---
 ```

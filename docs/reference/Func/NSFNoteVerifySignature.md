@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteVerifySignature - Verifies a signature on a note.
 ---
 ```

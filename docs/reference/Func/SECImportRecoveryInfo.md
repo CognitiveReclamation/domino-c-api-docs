@@ -1,4 +1,4 @@
-##### Function : Recovery
+##### Function Group : Recovery
 ##### SECImportRecoveryInfo - Import recovery information into an ID file
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### NSFGetMaxPasswordAccess - Returns the maximum internet name and password access level.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFFindDesignNoteByName - * OBSOLETE * Calls NIFFindDesignNote with the Class argument set to NOTE_CLASS_ALL.
 ---
 ```

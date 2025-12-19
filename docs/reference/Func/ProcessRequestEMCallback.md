@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### ProcessRequestEMCallback - Extension Manager callback for EM_ADMINPPROCESSREQUEST,
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Security
+##### Function Group : Security
 ##### NSFNoteSignExt3 - Sign all or specific items in a note and append a signature item to the note.
 ---
 ```

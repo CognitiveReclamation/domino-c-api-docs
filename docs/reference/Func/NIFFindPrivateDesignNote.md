@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFFindPrivateDesignNote - Returns the note ID of the specified private design note
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveDocumentExport - Exports an archived document to a stream format.
 ---
 ```

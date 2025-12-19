@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteUnsign - Unsigns a note.
 ---
 ```

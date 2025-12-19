@@ -1,4 +1,4 @@
-##### Function : OS File
+##### Function Group : OS File
 ##### OSPathNetParse - Breaks pathname into port, server, and file names.
 ---
 ```

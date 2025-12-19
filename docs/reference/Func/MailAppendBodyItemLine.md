@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailAppendBodyItemLine - Appends a line of text to an in-memory text Body item. 
 ---
 ```

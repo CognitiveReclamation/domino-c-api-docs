@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailParseMailAddress - Parses mail originator or recipient address into name and domain.
 ---
 ```

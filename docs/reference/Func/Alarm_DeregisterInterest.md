@@ -1,4 +1,4 @@
-##### Function : Alarms
+##### Function Group : Alarms
 ##### Alarm_DeregisterInterest - Deregister interest in alarms.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFUpdateCollection - Update a collection.
 ---
 ```

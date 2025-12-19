@@ -1,4 +1,4 @@
-##### Function : ID vault
+##### Function Group : ID vault
 ##### SECidfSync - Synch the ID file contents to the vault
 ---
 ```

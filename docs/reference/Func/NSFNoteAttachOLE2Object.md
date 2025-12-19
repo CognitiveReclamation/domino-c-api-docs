@@ -1,4 +1,4 @@
-##### Function : OLE
+##### Function Group : OLE
 ##### NSFNoteAttachOLE2Object - Attach an OLE structured storage object to the specified Note, creating the OLE $FILE objects using the specified storage file.
 ---
 ```

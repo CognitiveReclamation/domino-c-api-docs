@@ -1,4 +1,4 @@
-##### Function : Search
+##### Function Group : Search
 ##### NSFQueryDBExt - Executes a Domino Query Language query and return results, parse or explain output
 ---
 ```

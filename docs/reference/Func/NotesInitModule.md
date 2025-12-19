@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesInitModule - Return module handles used by Domino and Notes.
 ---
 ```

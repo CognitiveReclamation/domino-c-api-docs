@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### NIFGetViewRebuildDir - Return a view directory name.
 ---
 ```

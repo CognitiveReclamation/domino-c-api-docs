@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_memfree - Free allocated LDAP memory
 ---
 ```

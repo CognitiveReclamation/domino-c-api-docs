@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_goto_next_word_end - Advances a pointer to the first character following the current word in a string.
 ---
 ```

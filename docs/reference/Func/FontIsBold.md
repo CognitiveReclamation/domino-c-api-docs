@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsBold - Returns TRUE if the specified FONTID has the BOLD attribute set, FALSE otherwise.
 ---
 ```

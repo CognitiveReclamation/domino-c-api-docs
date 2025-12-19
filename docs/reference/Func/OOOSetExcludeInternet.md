@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOSetExcludeInternet - This function sets a flag which defines how to treat internet emails. 
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_err2string - Maps numerical error codes to character strings.
 ---
 ```

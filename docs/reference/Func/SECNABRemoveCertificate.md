@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### SECNABRemoveCertificate - Remove certificate from an open note.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLEnumEntries - Enumerates an access control list's entries.
 ---
 ```

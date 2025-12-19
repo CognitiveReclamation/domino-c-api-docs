@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### ConvertTextToTIMEDATE - Converts a character time/date string to TIMEDATE.
 ---
 ```

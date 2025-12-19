@@ -1,4 +1,4 @@
-##### Function : Search
+##### Function Group : Search
 ##### NSFSearchWithUserNameList - Scans database or directory, processing matching items.
 ---
 ```

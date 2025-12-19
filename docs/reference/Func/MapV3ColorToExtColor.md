@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### MapV3ColorToExtColor - Convert a Notes Release 3 color index to a Notes Release 4 compatible color index.
 ---
 ```

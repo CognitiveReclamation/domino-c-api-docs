@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqMoveComplete - Create an "Initiate Rename in Address Book" request.
 ---
 ```

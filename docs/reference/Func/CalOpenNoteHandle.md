@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalOpenNoteHandle - This is a method to get a note handle for an entry on the calendar.
 ---
 ```

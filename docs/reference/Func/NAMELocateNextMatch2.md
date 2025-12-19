@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### NAMELocateNextMatch2 - Locate the next match in a record in a look up buffer
 ---
 ```

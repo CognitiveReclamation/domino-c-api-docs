@@ -1,4 +1,4 @@
-##### Function : Item Conversion
+##### Function Group : Item Conversion
 ##### ConvertItemToText - Convert composite or text item to character text.
 ---
 ```

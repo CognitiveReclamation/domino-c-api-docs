@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsSubScript - Returns TRUE if the specified FONTID has the SUBSCRIPT attribute set, FALSE otherwise.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLGetFlags - Return flags that apply to the entire ACL.
 ---
 ```

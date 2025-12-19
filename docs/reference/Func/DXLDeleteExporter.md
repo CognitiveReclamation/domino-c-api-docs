@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### DXLDeleteExporter - Delete DXL exporter
 ---
 ```

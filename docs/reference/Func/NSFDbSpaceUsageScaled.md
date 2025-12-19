@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbSpaceUsageScaled - Returns information about the usage of space in a database in granules.
 ---
 ```

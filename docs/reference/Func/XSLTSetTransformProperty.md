@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### XSLTSetTransformProperty - Set an XSLT Transform Property Value
 ---
 ```

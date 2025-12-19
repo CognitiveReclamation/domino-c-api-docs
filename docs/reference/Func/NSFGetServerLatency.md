@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### NSFGetServerLatency - Estimate the time required to access a server.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteDelete - Deletes a note from a database.
 ---
 ```

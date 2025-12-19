@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbIDGet - Get the database's ID (DBID).
 ---
 ```

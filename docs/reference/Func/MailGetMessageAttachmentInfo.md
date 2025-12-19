@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageAttachmentInfo - Returns information regarding an attachment of a mail message.
 ---
 ```

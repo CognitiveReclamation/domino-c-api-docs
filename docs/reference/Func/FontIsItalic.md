@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsItalic - Returns TRUE if the specified FONTID has the ITALIC attribute set, FALSE otherwise.
 ---
 ```

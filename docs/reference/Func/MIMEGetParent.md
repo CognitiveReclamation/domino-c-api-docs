@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetParent - get a pointer to the parent MIME entity for the input MIME entity.
 
 ---

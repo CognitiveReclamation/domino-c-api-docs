@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageOriginator - Returns name/address of the originator of a message.
 ---
 ```

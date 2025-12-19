@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsEmboss - Returns TRUE if the specified FONTID has the EMBOSS attribute set, FALSE otherwise.
 ---
 ```

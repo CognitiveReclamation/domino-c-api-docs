@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSRetrieveGroups - Retrieve Groups within an array of DUS_ENTRY structs, for upgrade/migration.
 ---
 ```

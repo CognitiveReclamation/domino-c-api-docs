@@ -1,4 +1,4 @@
-##### Function : Message Queues
+##### Function Group : Message Queues
 ##### MQIsQuitPending - Test whether the specified message queue is in a QUIT state.
 ---
 ```

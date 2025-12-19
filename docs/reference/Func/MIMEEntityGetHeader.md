@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityGetHeader - get the string value for the indicated header; returns a pointer to everything after the field name, colon.
 ---
 ```

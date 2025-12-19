@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### Schedule_NewFromSchedList - Adds a schedule to a schedule container
 ---
 ```

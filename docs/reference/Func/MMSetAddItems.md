@@ -1,4 +1,4 @@
-##### Function : Mail
+##### Function Group : Mail
 ##### MMSetAddItems - set Conversion Controls 'add items setting' setting.
 ---
 ```

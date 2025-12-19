@@ -1,4 +1,4 @@
-##### Function : Unread Notes
+##### Function Group : Unread Notes
 ##### NSFDbGetUnreadNoteTable - Create an ID Table of unread notes
 ---
 ```

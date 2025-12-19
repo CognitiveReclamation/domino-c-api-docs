@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsExtrude - Returns TRUE if the specified FONTID has the EXTRUDE attribute set, FALSE otherwise.
 ---
 ```

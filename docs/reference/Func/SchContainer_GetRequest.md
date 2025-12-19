@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### SchContainer_GetRequest - Get the first request in a container.
 ---
 ```

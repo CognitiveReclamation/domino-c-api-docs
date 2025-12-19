@@ -1,4 +1,4 @@
-##### Function : Clusters
+##### Function Group : Clusters
 ##### NSPingServer - Attempt to detect if a server is reachable.
 ---
 ```

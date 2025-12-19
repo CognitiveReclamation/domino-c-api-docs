@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbLocateByReplicaID - Locate a database by replica ID.
 ---
 ```

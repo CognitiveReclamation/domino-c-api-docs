@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityContentLocation - get the string for the Content-Location header; returns everything after the field name, colon.
 ---
 ```

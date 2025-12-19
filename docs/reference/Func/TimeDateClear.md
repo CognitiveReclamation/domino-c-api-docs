@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeDateClear - Clears the TIMEDATE value.
 ---
 ```

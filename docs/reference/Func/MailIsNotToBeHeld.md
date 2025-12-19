@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailIsNotToBeHeld - Determine whether a mail message is not to be held.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : archiving service
+##### Function Group : archiving service
 ##### ArchiveDocumentInsertItem - Returns an extracted item back to an archive document instance.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : LotusScript
+##### Function Group : LotusScript
 ##### NSFNoteLSCompile - Compile a note containing LotusScript modules.
 ---
 ```

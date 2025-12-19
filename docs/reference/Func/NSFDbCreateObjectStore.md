@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCreateObjectStore - Create a Note Object store.
 ---
 ```

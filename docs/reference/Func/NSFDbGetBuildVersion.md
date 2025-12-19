@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetBuildVersion - Get the Domino or Notes build number.
 ---
 ```

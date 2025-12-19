@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVSetSimpleViewShowCurrentThread - Sets the EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_CURRENT_THREAD flag.
 ---
 ```

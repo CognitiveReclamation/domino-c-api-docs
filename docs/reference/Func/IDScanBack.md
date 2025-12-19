@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDScanBack - Scan the ID table for the last or previous entry.
 ---
 ```

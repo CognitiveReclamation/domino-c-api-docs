@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### AddInMain - Entry point for IBM Domino Server Add-in API programs.
 ---
 ```

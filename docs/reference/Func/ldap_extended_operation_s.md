@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_extended_operation_s - Allow sychronous extended LDAP operations to be passed to the server.
 ---
 ```

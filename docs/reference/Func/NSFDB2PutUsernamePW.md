@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDB2PutUsernamePW - Store a DB2 username and password in a Notes ID file.
 ---
 ```

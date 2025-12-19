@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemRealloc - Change the size of an existing Domino memory object.
 ---
 ```

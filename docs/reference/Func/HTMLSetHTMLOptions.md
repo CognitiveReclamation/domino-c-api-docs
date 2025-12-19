@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLSetHTMLOptions - Set HTML Options
 ---
 ```

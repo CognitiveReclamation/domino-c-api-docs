@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbAccessGet - Get the current access level for an open database.
 ---
 ```

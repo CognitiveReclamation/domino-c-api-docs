@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECKFMCreatePassword - Returns the encoded password, given a non-encoded password.
 ---
 ```

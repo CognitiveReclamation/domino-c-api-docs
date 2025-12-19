@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearStrikeOut - Turns off the STRIKEOUT attribute in the specified FONTID
 ---
 ```

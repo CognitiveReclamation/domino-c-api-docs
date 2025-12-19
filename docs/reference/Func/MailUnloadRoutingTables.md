@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailUnloadRoutingTables - Unload mail routing tables from memory.
 ---
 ```

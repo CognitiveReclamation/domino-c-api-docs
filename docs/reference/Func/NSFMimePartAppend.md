@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartAppend - Adds a TYPE_MIME_PART item to a note
 
 ---

@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVIsSimpleViewShowAsWebLink - Returns TRUE if EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_AS_WEB_LINK flag is set, FALSE otherwise.
 ---
 ```

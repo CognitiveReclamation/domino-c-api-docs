@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetFirstSubpart - Get the first child of the current multipart entity.
 ---
 ```

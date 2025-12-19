@@ -1,4 +1,4 @@
-##### Function : Data Manipulation
+##### Function Group : Data Manipulation
 ##### HIWORD - Returns the high-order WORD of a DWORD.
 ---
 ```

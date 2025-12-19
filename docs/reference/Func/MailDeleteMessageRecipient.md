@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailDeleteMessageRecipient - Deletes a message recipient from the list of recipients.
 ---
 ```

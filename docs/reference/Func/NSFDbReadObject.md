@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbReadObject - Read an object into memory.
 ---
 ```

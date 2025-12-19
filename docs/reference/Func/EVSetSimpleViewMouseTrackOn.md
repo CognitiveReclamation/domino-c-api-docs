@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVSetSimpleViewMouseTrackOn - Sets the EMBEDDEDVIEW_FLAG_SIMPLE_MOUSE_TRACK_ON flag.
 ---
 ```

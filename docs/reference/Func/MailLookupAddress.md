@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailLookupAddress - Returns the full mail address of the specified user.
 ---
 ```

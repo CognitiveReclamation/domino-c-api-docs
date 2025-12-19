@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEConvertCDParts - Convert all of the TYPE_COMPOSITE items to TYPE_MIME_PART.
 ---
 ```

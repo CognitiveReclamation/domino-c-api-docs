@@ -1,4 +1,4 @@
-##### Function : File Attachment
+##### Function Group : File Attachment
 ##### NSFNoteExtractWithCallback - Extract a file with a user defined call back function.
 ---
 ```

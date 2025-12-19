@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCollectionGetNumEntries - Returns the number of entries in the hCollection collection. 
 ---
 ```

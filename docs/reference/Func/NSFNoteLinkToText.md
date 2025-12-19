@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### NSFNoteLinkToText - Convert NOTELINK to tagged text.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeDateAdjust - Change the time and/or date of a binary TIMEDATE.
 ---
 ```

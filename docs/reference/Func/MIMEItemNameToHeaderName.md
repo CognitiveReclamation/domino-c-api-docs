@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEItemNameToHeaderName - Map a Notes item name name to an Internet header, optionally providing additional information about the item.  
 ---
 ```

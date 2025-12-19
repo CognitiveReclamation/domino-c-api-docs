@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSExtendedErrorText - Retrieves the text to be displayed in the event of an error calling the DUS extension DLL.
 ---
 ```

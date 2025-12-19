@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetReadReceipt - get Conversion Controls 'read receipt' setting
 ---
 ```

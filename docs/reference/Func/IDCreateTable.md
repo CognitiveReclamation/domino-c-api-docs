@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDCreateTable - Creates an ID Table.
 ---
 ```

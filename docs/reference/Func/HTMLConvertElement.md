@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLConvertElement - Converts a portion of a note item
 ---
 ```

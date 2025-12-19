@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetAttachEncoding - set Conversion Controls 'attachment encoding' setting
 ---
 ```

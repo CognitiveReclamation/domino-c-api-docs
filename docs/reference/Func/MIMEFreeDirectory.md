@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEFreeDirectory - Free the memory associated with an open MIMEDIRECTORY.
 ---
 ```

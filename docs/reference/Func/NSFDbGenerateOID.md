@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGenerateOID - Create new Originator ID for note in database.
 ---
 ```

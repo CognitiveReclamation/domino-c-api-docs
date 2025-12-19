@@ -1,4 +1,4 @@
-##### Function : Compound Text 
+##### Function Group : Compound Text 
 ##### CompoundTextAssimilateBuffer - Append the contents in PABID's (Personal Address Book ID's )  of a compound text buffer to a compound text context.
 ---
 ```

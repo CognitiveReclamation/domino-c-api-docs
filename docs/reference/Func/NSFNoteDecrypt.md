@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteDecrypt - Decrypts (unseals) a note.
 ---
 ```

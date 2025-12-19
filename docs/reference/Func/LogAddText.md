@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogAddText - Add a text item to a log entry.
 ---
 ```

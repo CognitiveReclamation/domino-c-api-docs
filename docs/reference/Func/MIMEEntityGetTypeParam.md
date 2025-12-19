@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityGetTypeParam - Get the string value and length of a MIME parameter for the input MIME entity.
 ---
 ```

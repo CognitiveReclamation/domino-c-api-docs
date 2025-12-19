@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupStart - Initiate backup of a database.
 ---
 ```

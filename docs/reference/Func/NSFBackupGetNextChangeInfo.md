@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupGetNextChangeInfo - Get next portion of the backup change information.
 ---
 ```

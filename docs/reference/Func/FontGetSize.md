@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontGetSize - Returns the size (in points) of the font.
 ---
 ```

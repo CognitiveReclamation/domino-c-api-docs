@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityContentSubtype - return the content subtype for the input MIME entity.
 
 ---

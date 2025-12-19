@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeDateCompare - Compares two binary TIMEDATE values.
 ---
 ```

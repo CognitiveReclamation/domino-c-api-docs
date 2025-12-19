@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFGetTransLogStyle - Determine what type of transactional logging is being performed on this server.
 ---
 ```

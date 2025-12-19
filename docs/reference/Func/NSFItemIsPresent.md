@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemIsPresent - Return TRUE if an Item is present in a note.
 ---
 ```

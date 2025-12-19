@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemoryFree - Deallocate memory
 ---
 ```

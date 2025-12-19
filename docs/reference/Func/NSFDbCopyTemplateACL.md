@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCopyTemplateACL - Copy database template's ACL to a new database.
 ---
 ```

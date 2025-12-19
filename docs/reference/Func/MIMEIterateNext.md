@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEIterateNext - Get the next MIME entity in the MIME directory
 ---
 ```

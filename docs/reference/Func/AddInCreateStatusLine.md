@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInCreateStatusLine - Creates a new status line for a server add-in task, returning a descriptor handle
 ---
 ```

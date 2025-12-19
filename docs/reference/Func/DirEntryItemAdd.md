@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirEntryItemAdd - Overwrites the values of an entry item. 
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Server
+##### Function Group : Server
 ##### NSGetServerList - Return a list of known servers on a given port.
 ---
 ```

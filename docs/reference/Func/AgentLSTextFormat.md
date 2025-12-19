@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentLSTextFormat - Convert LotusScript to IDE readable format.
 ---
 ```

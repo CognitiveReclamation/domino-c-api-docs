@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteFindMatchingItem - Find item in one note that matches the same item in another.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbDeleteExtended - Delete a database.
 ---
 ```

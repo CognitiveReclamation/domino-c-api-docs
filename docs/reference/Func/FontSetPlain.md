@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetPlain - Turns off all of the style attributes (BOLD, ITALIC, etc.) in the specified FONTID.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeExtractDate - Extracts the Julian date, including zone information, from a TIMEDATE value.
 ---
 ```

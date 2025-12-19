@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailSendDeliveryReport - Sends a Delivery Report back to a message's originator.
 ---
 ```

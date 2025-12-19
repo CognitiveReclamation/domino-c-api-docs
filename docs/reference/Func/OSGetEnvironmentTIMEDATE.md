@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSGetEnvironmentTIMEDATE - Get a timedate from an environment variable. 
 ---
 ```

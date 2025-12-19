@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_set_option - Used to set LDAP session preferences.
 ---
 ```

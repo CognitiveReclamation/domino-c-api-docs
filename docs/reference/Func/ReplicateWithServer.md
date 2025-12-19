@@ -1,4 +1,4 @@
-##### Function : Replication
+##### Function Group : Replication
 ##### ReplicateWithServer - Replicate with a server from a local system.
 ---
 ```

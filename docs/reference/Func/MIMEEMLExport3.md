@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEMLExport3 - Exports the MIME content (e-mail messages) of given noteid into the eml file.
 ---
 ```

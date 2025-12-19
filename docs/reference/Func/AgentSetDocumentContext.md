@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentSetDocumentContext - Assigns open document to current agent runtime context handle.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECReattachToRootID - Bind a sub-process to the ID file of the parent process.
 ---
 ```

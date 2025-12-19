@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbOpenTemplate - Opens an existing Domino database or database template in either the private or shared data directory.
 ---
 ```

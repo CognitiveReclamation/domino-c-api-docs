@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbClassGet - Gets the database creation class.
 ---
 ```

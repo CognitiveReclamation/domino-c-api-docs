@@ -1,4 +1,4 @@
-##### Function : OS Blocks
+##### Function Group : OS Blocks
 ##### ISNULLBLOCKID - Test a BLOCKID for NULL.
 ---
 ```

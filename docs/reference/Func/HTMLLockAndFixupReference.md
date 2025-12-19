@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLLockAndFixupReference - Prepare a reference for use.
 ---
 ```

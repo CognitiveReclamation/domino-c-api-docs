@@ -1,4 +1,4 @@
-##### Function : OLE
+##### Function Group : OLE
 ##### NSFNoteOLEAssociateFileToObject - Associate an attachment ($FILE) with an OLE object.
 ---
 ```

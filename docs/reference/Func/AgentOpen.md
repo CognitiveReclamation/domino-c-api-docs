@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentOpen - Open a note containing an Agent.
 ---
 ```

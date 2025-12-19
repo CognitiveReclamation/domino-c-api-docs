@@ -1,4 +1,4 @@
-##### Function : Events
+##### Function Group : Events
 ##### EventQueueGet - Remove an event from an event queue.
 ---
 ```

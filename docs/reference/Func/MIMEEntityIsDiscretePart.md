@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityIsDiscretePart - returns TRUE if the input MIME entity is neither a message nor a multipart entity.
 
 ---

@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageItemHandle - Returns a handle to the value for a message header item.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### SCHED_ATTR_AVAILABLE - Check if time is available.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalReadNotice - This will return iCalendar data representing a notice with the specified NOTIED.
 ---
 ```

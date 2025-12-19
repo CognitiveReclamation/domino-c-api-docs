@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSRetrieveUsers - Retrieve Users within an array of DUS_ENTRY structs, for upgrade/migration.
 ---
 ```

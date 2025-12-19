@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbSetObjectStoreID - Set the replica ID of a Domino Object Store in a Domino database.
 ---
 ```

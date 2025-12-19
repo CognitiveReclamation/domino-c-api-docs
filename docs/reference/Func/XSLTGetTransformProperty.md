@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### XSLTGetTransformProperty - Get an XSLT Tranform Property Value
 ---
 ```

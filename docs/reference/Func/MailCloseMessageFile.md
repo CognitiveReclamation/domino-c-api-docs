@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailCloseMessageFile - Closes an open message file.
 ---
 ```

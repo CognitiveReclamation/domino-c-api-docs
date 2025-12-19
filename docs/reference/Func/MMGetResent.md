@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetResent - get Conversion Controls 'support resent headers' setting
 ---
 ```

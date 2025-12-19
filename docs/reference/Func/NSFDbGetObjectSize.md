@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetObjectSize - Get the size and class of an object in a database file.
 ---
 ```

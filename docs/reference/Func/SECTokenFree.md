@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECTokenFree - Free a Single Sign-On Token.
 ---
 ```

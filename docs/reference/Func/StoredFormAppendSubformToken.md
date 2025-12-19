@@ -1,4 +1,4 @@
-##### Function : Form
+##### Function Group : Form
 ##### StoredFormAppendSubformToken - Add a token to the end of a subform name so that the subform won't be found in a pre 6 Client/Server
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentSetHttpStatusCode - Set an agent's return http status code.
 ---
 ```

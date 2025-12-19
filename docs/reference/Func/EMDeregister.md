@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### EMDeregister - Deregisters functions from Extension Manager
 ---
 ```

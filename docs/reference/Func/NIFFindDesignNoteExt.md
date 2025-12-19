@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFFindDesignNoteExt - Returns the note ID of the specified form, view, shared folder, macro, or field note.
 ---
 ```

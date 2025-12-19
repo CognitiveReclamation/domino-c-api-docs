@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetSpecialNoteID - Get Note ID of Policy, Help or other special notes.
 ---
 ```

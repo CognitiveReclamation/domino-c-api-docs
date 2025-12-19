@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCreate - Creates a new Domino database.
 ---
 ```

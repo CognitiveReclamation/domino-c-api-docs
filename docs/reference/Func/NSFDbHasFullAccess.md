@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### NSFDbHasFullAccess - Check whether the database handle has full access to the database.
 ---
 ```

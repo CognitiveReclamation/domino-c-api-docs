@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### GETDATABORDERTYPE - Return the data border type value stored in a CDDATAFLAGS structure.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Signal Handler
+##### Function Group : Signal Handler
 ##### OSSetSignalHandler - Sets a signal handler.
 ---
 ```

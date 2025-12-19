@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_compare - Asynchronous compare attribute value assertion
 ---
 ```

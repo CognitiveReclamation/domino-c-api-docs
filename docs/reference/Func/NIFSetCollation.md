@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFSetCollation - Select current collation for a collection.
 ---
 ```

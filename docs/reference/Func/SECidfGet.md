@@ -1,4 +1,4 @@
-##### Function : ID vault
+##### Function Group : ID vault
 ##### SECidfGet - Get the id file from the vault
 ---
 ```

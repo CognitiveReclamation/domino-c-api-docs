@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### DXLImport - DXL import
 ---
 ```

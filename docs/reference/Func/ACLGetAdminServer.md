@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLGetAdminServer - Get the administration server for this ACL
 ---
 ```

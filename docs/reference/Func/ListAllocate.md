@@ -1,4 +1,4 @@
-##### Function : Text List Manipulation
+##### Function Group : Text List Manipulation
 ##### ListAllocate - Create a text list.
 ---
 ```

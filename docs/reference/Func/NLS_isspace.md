@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_isspace - Tests if a character is a whitespace character.
 ---
 ```

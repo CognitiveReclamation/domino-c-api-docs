@@ -1,4 +1,4 @@
-##### Function : Conversion
+##### Function Group : Conversion
 ##### ConvertNotesBitmap - Converts a Domino Bitmap
 ---
 ```

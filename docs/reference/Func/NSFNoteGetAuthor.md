@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteGetAuthor - Return the author of the note.
 ---
 ```

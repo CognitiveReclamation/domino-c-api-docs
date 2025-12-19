@@ -1,4 +1,4 @@
-##### Function : Full Text Search
+##### Function Group : Full Text Search
 ##### FTSearchExt - Extended full text search
 ---
 ```

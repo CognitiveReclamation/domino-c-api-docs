@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbDirGet - Get the database directory.
 ---
 ```

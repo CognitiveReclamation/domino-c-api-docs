@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetStripGroups - set Conversion Controls 'strip groups from addresses' setting
 ---
 ```

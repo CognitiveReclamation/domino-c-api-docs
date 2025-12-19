@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetUserActivity - Return the database user activity summary information.
 ---
 ```

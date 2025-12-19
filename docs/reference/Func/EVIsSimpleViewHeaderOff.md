@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVIsSimpleViewHeaderOff - Returns TRUE if EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_HEADER_OFF flag is set, FALSE otherwise.
 ---
 ```

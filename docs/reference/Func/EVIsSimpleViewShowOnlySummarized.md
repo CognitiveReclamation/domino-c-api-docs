@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVIsSimpleViewShowOnlySummarized - Returns TRUE if EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_ONLY_SUMMARIZED flag is set, FALSE otherwise.
 
 ---

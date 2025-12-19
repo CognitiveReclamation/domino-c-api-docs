@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEConvertRFC822TextItems - Convert all TYPE_RFC822_TEXT items into their pre-V5 equivalents.
 ---
 ```

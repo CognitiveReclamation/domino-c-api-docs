@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInIdleDelay - Yield processor for specified time, and check if termination required
 ---
 ```

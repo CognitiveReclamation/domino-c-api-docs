@@ -1,4 +1,4 @@
-##### Function : Progress
+##### Function Group : Progress
 ##### NEMProgressDeltaPos - increment the progress
 
 ---

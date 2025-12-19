@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteCheck - Checks that each item in a note is correctly structured.
 ---
 ```

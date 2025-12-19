@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirEntryFree - Free the memory associated with an entry returned by a get operation. 
 ---
 ```

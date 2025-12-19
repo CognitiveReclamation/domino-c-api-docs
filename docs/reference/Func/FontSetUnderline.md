@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetUnderline - Turns on the UNDERLINE attribute in the specified FONTID.
 ---
 ```

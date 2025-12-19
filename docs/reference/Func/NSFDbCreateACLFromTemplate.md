@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCreateACLFromTemplate - Create access control list from template.
 ---
 ```

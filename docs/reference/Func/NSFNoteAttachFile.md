@@ -1,4 +1,4 @@
-##### Function : File Attachment
+##### Function Group : File Attachment
 ##### NSFNoteAttachFile - Attaches a disk file to a note.
 ---
 ```

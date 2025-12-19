@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetEntityData - get the data for a MIME entity.  May fetch boundary, headers, and body separately or all together.
 
 ---

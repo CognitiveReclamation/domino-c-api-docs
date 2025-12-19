@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### NSFMarkReadEMCallback - Extension Manager callback for EM_NSFMARKREAD
 ---
 ```

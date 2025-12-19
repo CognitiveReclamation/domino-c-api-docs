@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### ConvertTIMEDATEToText - Converts a binary TIMEDATE to a character text string.
 ---
 ```

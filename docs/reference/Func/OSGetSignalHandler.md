@@ -1,4 +1,4 @@
-##### Function : Signal Handler
+##### Function Group : Signal Handler
 ##### OSGetSignalHandler - Returns a pointer to a signal handler.
 ---
 ```

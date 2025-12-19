@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### FolderDocCount - Finds the number of entries in a folder's index.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEFreeEntityDataObject - free the database object (i.e., file attachment) which contains entity's MIME data.
 ---
 ```

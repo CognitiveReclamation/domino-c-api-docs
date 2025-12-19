@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_isupper - Tests if a character is an uppercase alphabetic character.
 ---
 ```

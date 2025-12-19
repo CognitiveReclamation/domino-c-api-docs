@@ -1,4 +1,4 @@
-##### Function : Basic Encoding Rules
+##### Function Group : Basic Encoding Rules
 ##### ber_first_element - Used to traverse a set or sequence of data values.
 ---
 ```

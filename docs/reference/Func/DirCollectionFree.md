@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCollectionFree - Free the memory associated with a collection of entries returned by a search operation.
 ---
 ```

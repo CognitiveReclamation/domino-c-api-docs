@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFTakeDatabaseOffline - Take a database offline to allow recovery.
 ---
 ```

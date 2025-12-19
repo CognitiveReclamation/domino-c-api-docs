@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECTokenValidate - Validate a Single Sign-On Token.
 ---
 ```

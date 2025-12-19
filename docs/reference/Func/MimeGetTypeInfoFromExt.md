@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MimeGetTypeInfoFromExt - given a file extension, returns a MIME type, subtype, and description.
 
 ---

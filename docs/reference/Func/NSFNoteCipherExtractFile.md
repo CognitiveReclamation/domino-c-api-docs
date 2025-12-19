@@ -1,4 +1,4 @@
-##### Function : encryption
+##### Function Group : encryption
 ##### NSFNoteCipherExtractFile - Extract a file from an item in a note.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontGetStyle - Returns the value of FONTID's Attrib byte.
 ---
 ```

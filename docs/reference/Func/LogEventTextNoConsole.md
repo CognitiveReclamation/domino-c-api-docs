@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogEventTextNoConsole - Same as LogEventText, with no output to console
 ---
 ```

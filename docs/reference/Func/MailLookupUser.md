@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailLookupUser - Returns mail information for a specified user name.
 ---
 ```

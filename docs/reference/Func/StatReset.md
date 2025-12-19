@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### StatReset - Set a numeric-additive statistic to 0.
 ---
 ```

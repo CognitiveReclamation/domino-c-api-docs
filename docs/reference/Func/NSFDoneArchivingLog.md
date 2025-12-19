@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFDoneArchivingLog - Marks the specified log file as archived.
 ---
 ```

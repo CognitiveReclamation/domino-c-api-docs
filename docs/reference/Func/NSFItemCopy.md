@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemCopy - Copies an item from one note to another by BLOCKID.
 ---
 ```

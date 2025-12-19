@@ -1,4 +1,4 @@
-##### Function : Full Text Search
+##### Function Group : Full Text Search
 ##### FTCloseSearch - Closes an opened full text search handle.
 ---
 ```

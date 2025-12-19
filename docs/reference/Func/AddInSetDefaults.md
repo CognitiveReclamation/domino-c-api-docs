@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInSetDefaults - Set the calling task's module handle and default status line
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Miscellaneous
+##### Function Group : Miscellaneous
 ##### ERROR_REMOTE - Indicate whether the STS_REMOTE bit is set.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearUnderline - Turns off the UNDERLINE attribute in the specified FONTID
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### Schedule_ExtractMoreSchedList - Extract more schedule list information.
 ---
 ```

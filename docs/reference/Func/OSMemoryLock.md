@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemoryLock - Lock an object in memory and return its address
 ---
 ```

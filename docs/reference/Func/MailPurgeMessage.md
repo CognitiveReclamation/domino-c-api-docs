@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailPurgeMessage - Deletes message from message file under certain conditions.
 ---
 ```

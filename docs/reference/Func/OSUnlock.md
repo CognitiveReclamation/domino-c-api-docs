@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSUnlock - Unlock a Domino memory object.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbStampNotes - Set same item value for every note in ID Table.
 ---
 ```

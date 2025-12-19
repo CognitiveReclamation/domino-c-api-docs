@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFNoteHasMIME - Check to see if a note has any MIME content.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### NSFGetServerStats - Get named statistics from the server.
 ---
 ```

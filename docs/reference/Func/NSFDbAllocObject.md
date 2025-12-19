@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbAllocObject - Allocates an object in a Domino database file.
 ---
 ```

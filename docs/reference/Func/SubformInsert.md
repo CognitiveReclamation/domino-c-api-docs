@@ -1,4 +1,4 @@
-##### Function : Form
+##### Function Group : Form
 ##### SubformInsert - Insert subform into form or subform design note.
 ---
 ```

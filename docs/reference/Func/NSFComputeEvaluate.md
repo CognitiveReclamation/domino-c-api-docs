@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFComputeEvaluate - Evaluate a formula.
 ---
 ```

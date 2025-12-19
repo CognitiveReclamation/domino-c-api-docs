@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### NAMEGetTextItem2 - Copy a text item from a lookup buffer into the caller's buffer
 ---
 ```

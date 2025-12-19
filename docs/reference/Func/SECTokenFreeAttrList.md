@@ -1,4 +1,4 @@
-##### Function : SSO
+##### Function Group : SSO
 ##### SECTokenFreeAttrList - Free an attribute list
 ---
 ```

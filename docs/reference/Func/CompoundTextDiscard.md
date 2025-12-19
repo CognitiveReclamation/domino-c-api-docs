@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextDiscard - Discard a CompoundText context.
 ---
 ```

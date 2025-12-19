@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetMajMinVersion - Get information about code level running on a machine
 ---
 ```

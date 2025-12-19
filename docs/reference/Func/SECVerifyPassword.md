@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECVerifyPassword - Verifies an unencoded password against a digest password value.
 ---
 ```

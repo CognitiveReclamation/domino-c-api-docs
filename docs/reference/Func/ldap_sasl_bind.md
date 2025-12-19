@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_sasl_bind - Initiate an asynchronous SASL bind operation
 ---
 ```

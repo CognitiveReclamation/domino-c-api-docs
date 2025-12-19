@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_first_attribute - Get the first of the attribute types returned with an entry.
 ---
 ```

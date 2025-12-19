@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDIsPresent - Determine if ID is present in an ID Table.
 ---
 ```

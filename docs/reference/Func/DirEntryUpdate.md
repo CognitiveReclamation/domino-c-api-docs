@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirEntryUpdate - Update the in-memory  hEntry object to the directory, committing all the changes that have been made.
 ---
 ```

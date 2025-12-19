@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLDestroyConverter - Destroy the converter.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### ConvertTIMEDATEPAIRToText - Converts binary TIMEDATE_PAIR to a character text string.
 ---
 ```

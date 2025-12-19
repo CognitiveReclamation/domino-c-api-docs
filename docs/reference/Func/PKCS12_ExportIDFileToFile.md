@@ -1,4 +1,4 @@
-##### Function : IDs
+##### Function Group : IDs
 ##### PKCS12_ExportIDFileToFile - Writes the key and the certificates found in an ID file to a PKCS12 file.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_string_chars - Returns the number of characters in a string.
 ---
 ```

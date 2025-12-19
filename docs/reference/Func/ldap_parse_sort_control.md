@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_parse_sort_control - Decode the server-side sort control return information.
 ---
 ```

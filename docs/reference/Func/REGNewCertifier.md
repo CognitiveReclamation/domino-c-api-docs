@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGNewCertifier - Creates either an Organizational or Organizational Unit certifier.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Events
+##### Function Group : Events
 ##### EventQueueFree - Destroy an event queue.
 ---
 ```

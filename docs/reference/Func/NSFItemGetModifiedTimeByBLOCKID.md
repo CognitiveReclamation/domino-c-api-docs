@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemGetModifiedTimeByBLOCKID - Get the last modified time for an item, given the item's BLOCKID.
 ---
 ```

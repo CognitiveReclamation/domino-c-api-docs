@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_put_term - Copy a character from one buffer to another, then NULL-terminate the output buffer.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbReadACL - Read in the access control list of a database.
 ---
 ```

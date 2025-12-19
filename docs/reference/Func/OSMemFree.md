@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemFree - Deallocate (free) a block of Domino memory.
 ---
 ```

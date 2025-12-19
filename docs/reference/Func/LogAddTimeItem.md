@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogAddTimeItem - Add a Time/Date to a log entry.
 ---
 ```

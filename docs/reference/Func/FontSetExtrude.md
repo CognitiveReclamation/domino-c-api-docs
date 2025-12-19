@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetExtrude - Turns on the EXTRUDE attribute in the specified FONTID.
 ---
 ```

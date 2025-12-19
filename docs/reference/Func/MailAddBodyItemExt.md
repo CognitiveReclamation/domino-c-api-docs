@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailAddBodyItemExt - Adds an in-memory text Body item to an open message, allowing use of NLS_INFO structure.
 ---
 ```

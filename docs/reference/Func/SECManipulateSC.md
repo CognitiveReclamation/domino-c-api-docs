@@ -1,4 +1,4 @@
-##### Function : Smartcards
+##### Function Group : Smartcards
 ##### SECManipulateSC - Smartcard manipulation function.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Clusters
+##### Function Group : Clusters
 ##### NSFDbMarkForDelete - Marks a database for deletion when there are no more user sessions attached to the database.
 ---
 ```

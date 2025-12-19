@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartAppendStream - Appends data to a MIME part item.
 ---
 ```

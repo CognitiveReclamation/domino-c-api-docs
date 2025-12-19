@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### REPL_GET_PRIORITY - Return replication priority value.
 ---
 ```

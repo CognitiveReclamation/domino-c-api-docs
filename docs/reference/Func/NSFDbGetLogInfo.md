@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFDbGetLogInfo - Check if database is logged.
 ---
 ```

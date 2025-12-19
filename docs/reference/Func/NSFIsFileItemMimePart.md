@@ -1,4 +1,4 @@
-##### Function : NSFIsFileItemMimePart
+##### Function Group : NSFIsFileItemMimePart
 ##### NSFIsFileItemMimePart - Check to see given item ($File) has MIME part content. 
 ---
 ```

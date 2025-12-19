@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageBodyComposite - Writes the composite text message body item(s) to a file.
 ---
 ```

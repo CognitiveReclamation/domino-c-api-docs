@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_find - Finds the first instance of a character in a string, given a set of search characters.
 ---
 ```

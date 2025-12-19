@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsUnderline - Returns TRUE if the specified FONTID has the UNDERLINE attribute set, FALSE otherwise.
 ---
 ```

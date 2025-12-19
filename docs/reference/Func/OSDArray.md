@@ -1,4 +1,4 @@
-##### Function : Dynamic Array
+##### Function Group : Dynamic Array
 ##### OSDArray - Return a pointer to the elements in the dynamic array.
 ---
 ```

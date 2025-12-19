@@ -1,4 +1,4 @@
-##### Function : Basic Encoding Rules
+##### Function Group : Basic Encoding Rules
 ##### ber_scanf - Used to decode a BerElement
 ---
 ```

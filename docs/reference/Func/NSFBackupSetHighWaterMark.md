@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupSetHighWaterMark - Indicate that backup has proceeded to a certain point.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Full Text Search
+##### Function Group : Full Text Search
 ##### FTDeleteIndex - Deletes a full text index for a database.
 ---
 ```

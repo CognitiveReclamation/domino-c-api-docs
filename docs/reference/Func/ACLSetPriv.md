@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLSetPriv - Sets the given bit in an ACL_PRIVILEGES structure.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### SECNABEnumerateCertificates - Enumerate certificates found in an open note.
 ---
 ```

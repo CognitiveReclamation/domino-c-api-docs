@@ -1,4 +1,4 @@
-##### Function : Recovery
+##### Function Group : Recovery
 ##### SECRecoverIDFile - Recover an ID file with multiple passwords
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFLocateNote - Update collection position for a note.
 ---
 ```

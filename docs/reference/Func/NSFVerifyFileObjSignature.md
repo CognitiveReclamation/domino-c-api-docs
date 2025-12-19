@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFVerifyFileObjSignature - Verifies a signature on an object.
 ---
 ```

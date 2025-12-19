@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_msgtype - Returns the type of the LDAP message.
 ---
 ```

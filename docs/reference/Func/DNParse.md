@@ -1,4 +1,4 @@
-##### Function : Distinguished Name
+##### Function Group : Distinguished Name
 ##### DNParse - Parses a distinguished name into standard components.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Composite Data
+##### Function Group : Composite Data
 ##### SETBORDERTYPE - Set the border type bits in the Flags member of a CDBAR structure
 ---
 ```

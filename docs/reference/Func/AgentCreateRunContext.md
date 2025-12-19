@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentCreateRunContext - Create an Agent run-time context.
 ---
 ```

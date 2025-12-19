@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextAddTextExt - Writes text to a CompoundText context.
 ---
 ```

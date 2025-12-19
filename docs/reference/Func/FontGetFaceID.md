@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontGetFaceID - Returns the value of the FONTID's Face byte.
 ---
 ```

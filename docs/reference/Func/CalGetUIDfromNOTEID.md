@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalGetUIDfromNOTEID - This is a convinience method that returns a UID from a NOTEID.
 ---
 ```

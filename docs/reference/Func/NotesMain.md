@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesMain - Entry point for character mode API programs.
 ---
 ```

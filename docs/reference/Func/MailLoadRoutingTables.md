@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailLoadRoutingTables - Load routing tables from the Domino Directory (Server's Address book).
 ---
 ```

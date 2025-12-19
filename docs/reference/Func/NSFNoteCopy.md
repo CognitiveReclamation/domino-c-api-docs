@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteCopy - Make an in-memory copy of a note.
 ---
 ```

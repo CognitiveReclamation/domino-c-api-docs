@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_get - Retrieves a character given a pointer to it, and also advances the pointer
 ---
 ```

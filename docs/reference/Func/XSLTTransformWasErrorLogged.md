@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### XSLTTransformWasErrorLogged - Test for error logged during XSLTTransform
 ---
 ```

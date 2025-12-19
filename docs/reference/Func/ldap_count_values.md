@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_count_values - Count the attribute entry values.
 ---
 ```

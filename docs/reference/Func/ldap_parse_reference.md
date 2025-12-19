@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_parse_reference - Extract referrals and controls.
 ---
 ```

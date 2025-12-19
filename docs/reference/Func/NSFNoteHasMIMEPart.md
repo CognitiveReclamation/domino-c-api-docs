@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFNoteHasMIMEPart - Check to see if the given note has any items of TYPE_MIME_PART
 ---
 ```

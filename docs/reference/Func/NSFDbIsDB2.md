@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFDbIsDB2 - Determines whether a Domino database is a DB2 database or an NSF database.
 ---
 ```

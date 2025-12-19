@@ -1,4 +1,4 @@
-##### Function : File Attachment
+##### Function Group : File Attachment
 ##### NSFNoteDetachFile - Deletes an attached file from a note.
 ---
 ```

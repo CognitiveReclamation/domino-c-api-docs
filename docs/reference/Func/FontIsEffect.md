@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsEffect - Returns TRUE if the specified FONTID has the EFFECT attribute set, FALSE otherwise.
 ---
 ```

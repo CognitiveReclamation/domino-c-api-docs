@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### IsRunAsWebUser - Indicate if a user is a web user.
 ---
 ```

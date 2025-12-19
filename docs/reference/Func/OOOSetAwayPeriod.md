@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOSetAwayPeriod - This function validates and sets the time parameters that control OOO. 
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### SchMsgQHandles_Free - Close the schedule gateway message queues.
 ---
 ```

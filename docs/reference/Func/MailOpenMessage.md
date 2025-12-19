@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailOpenMessage - Reads an outbound message from a message list into memory.
 ---
 ```

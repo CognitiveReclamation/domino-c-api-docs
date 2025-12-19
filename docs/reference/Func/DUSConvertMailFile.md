@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSConvertMailFile - Converts Non-Domino mail into Domino mail.
 ---
 ```

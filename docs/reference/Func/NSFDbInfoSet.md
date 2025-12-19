@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbInfoSet - Sets the database information buffer.
 ---
 ```

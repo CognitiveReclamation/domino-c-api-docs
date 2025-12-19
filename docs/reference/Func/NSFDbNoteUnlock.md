@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFDbNoteUnlock - Unlock a note
 ---
 ```

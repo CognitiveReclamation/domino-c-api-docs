@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### IntlTIMEDATEDeleteHandle - Delete handle to International TIMEDATE functionality.
 ---
 ```

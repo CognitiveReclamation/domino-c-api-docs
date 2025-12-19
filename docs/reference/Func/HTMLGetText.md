@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLGetText - Retrieves the generated HTML or binary data, copying it into user supplied buffer.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : ASP
+##### Function Group : ASP
 ##### NSFGetOrgDir - Get an organization's data directory (Domino ASP environment).
 ---
 ```

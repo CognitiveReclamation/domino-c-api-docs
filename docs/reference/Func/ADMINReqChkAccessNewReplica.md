@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqChkAccessNewReplica - Create a "Check Access for New Replica Creation" request. 
 ---
 ```

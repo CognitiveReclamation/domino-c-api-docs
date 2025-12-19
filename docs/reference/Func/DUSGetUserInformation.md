@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSGetUserInformation - Get Full User Information for this User to be migrated.
 ---
 ```

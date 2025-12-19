@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### DXLSetImporterProperty - Set DXL importer property
 ---
 ```

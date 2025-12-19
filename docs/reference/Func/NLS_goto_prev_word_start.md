@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_goto_prev_word_start - Moves a pointer to the first character of the previous word.
 ---
 ```

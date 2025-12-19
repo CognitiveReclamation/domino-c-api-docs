@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEStreamPutLine - Write a line to a MIME stream.
 ---
 ```

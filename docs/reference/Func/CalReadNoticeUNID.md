@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalReadNoticeUNID - Same as CalReadNotice but takes a UNID input instead of a NOTEID input.
 ---
 ```

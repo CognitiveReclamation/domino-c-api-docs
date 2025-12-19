@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemTimeCompare - Compare TYPE_TIME item value to a TIMEDATE.
 ---
 ```

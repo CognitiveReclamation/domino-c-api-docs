@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailReplaceHeaderItem - Adds a header item to an open message.
 ---
 ```

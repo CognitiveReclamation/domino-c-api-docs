@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_count_messages - Get the number of messages contained in a chain of results.
 ---
 ```

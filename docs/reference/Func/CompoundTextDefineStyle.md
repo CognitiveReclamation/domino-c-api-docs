@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextDefineStyle - Defines a CompoundText style.
 ---
 ```

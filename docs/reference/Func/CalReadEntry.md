@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalReadEntry - This will return complete iCalendar data for the specified entry.
 ---
 ```

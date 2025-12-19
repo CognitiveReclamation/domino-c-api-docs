@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteOpenSoftDelete - Opens a soft deleted note from a database.
 ---
 ```

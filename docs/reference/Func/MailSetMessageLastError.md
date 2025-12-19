@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailSetMessageLastError - Records text of last error when attempting to send a message.
 ---
 ```

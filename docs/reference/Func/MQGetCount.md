@@ -1,4 +1,4 @@
-##### Function : Message Queues
+##### Function Group : Message Queues
 ##### MQGetCount - Get the number of messages in the message queue.
 ---
 ```

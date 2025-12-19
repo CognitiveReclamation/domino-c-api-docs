@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCollectionPrint - Prints a DIRCOLLECTION's contents using a supplied println() routine.
 ---
 ```

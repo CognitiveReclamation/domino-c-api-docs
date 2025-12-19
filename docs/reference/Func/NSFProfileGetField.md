@@ -1,4 +1,4 @@
-##### Function : Profile Document
+##### Function Group : Profile Document
 ##### NSFProfileGetField - Get the value of the field in a profile document.
 ---
 ```

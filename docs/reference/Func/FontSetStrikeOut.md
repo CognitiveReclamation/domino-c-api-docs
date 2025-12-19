@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetStrikeOut - Turns on the STRIKEOUT attribute in the specified FONTID.
 ---
 ```

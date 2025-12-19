@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemSetTextSummary - Append an item of TYPE_TEXT to a note.
 ---
 ```

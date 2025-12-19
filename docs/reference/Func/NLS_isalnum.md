@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_isalnum - Tests if a character is an uppercase or lowercase alphabetic or is a numeric digit.
 ---
 ```

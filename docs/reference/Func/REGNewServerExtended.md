@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGNewServerExtended - Registers a new server.
 ---
 ```

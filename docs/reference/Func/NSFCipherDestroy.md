@@ -1,4 +1,4 @@
-##### Function : encryption
+##### Function Group : encryption
 ##### NSFCipherDestroy - Destroy a CIPHERHANDLE
 ---
 ```

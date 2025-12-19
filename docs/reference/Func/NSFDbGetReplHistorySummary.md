@@ -1,4 +1,4 @@
-##### Function : Replica Info
+##### Function Group : Replica Info
 ##### NSFDbGetReplHistorySummary - Return the replication history summary information.
 ---
 ```

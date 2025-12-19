@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVSetSimpleViewHeaderOff - Sets the EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_HEADER_OFF flag.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogAddNumberItem - Add a number to a log entry.
 ---
 ```

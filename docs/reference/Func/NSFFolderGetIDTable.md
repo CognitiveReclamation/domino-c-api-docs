@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### NSFFolderGetIDTable - Get the ID Table of notes in a folder.
 ---
 ```

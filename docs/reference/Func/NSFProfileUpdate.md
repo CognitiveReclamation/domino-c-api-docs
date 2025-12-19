@@ -1,4 +1,4 @@
-##### Function : Profile Document
+##### Function Group : Profile Document
 ##### NSFProfileUpdate - Update an open profile document.
 ---
 ```

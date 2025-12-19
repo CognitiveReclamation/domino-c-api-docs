@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFFindView - Returns the note ID of the specified view or shared folder note, given the name.
 ---
 ```

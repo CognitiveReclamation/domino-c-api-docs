@@ -1,4 +1,4 @@
-##### Function : Unread Notes
+##### Function Group : Unread Notes
 ##### NSFDbUpdateUnread - Update the unread note table.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentRedirectStdout - Set standard output redirection for LotusScript Agents
 ---
 ```

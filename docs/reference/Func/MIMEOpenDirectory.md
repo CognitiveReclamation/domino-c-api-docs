@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEOpenDirectory - create a MIMEDIRECTORY for an open Notes MIME format note.
 ---
 ```

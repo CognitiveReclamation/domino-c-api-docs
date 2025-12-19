@@ -1,4 +1,4 @@
-##### Function : Form
+##### Function Group : Form
 ##### SubformRemove - Remove a subform from a form or subform design note.
 ---
 ```

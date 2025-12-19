@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### NSFComputeObjectDigest - Create an object containing a signature digest.
 ---
 ```

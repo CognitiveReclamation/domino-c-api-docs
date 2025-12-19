@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### SETDATABORDERTYPE - Set the data border type bits stored in a Flags member of the CDDATAFLAGS structure.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Distinguished Name
+##### Function Group : Distinguished Name
 ##### DNCanonicalize - Canonicalizes an abbreviated distinguished name.
 ---
 ```

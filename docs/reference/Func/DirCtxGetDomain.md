@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxGetDomain - Gets the name of the Domino domain to perform directory operations on.
 ---
 ```

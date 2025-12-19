@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EC_FITTOCONTENTS - Evaluates the Flags member of CDEMBEDDEDCTL against EC_FLAG_UNITS
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Error Handling
+##### Function Group : Error Handling
 ##### PKG - Return the Domino package code.
 ---
 ```

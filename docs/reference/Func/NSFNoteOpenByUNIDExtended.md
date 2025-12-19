@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteOpenByUNIDExtended - Return a Notes document handle using the Universal Note ID.
 ---
 ```

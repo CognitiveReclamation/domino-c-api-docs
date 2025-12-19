@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogSetActivityStreamPosition - Sets the current position in an open activity logging stream
 ---
 ```

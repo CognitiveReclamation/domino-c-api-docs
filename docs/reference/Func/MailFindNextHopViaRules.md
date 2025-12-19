@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailFindNextHopViaRules - Find next hop to recipient using domain routing rules.
 ---
 ```

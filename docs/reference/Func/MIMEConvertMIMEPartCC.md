@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEConvertMIMEPartCC - Converts the input TYPE_MIME_PART item in an open note to a TYPE_COMPOSITE item.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### StatTraverse - Traverse the statistic(s) for one or more facilities.
 ---
 ```

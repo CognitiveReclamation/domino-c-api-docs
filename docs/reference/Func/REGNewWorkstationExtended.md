@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGNewWorkstationExtended - Registers a new workstation.
 ---
 ```

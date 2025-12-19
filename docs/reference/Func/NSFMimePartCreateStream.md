@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartCreateStream - Creates a context for streaming a large MIME part to a note item.  All other NSFMimePart*Stream functions use this context.
 ---
 ```

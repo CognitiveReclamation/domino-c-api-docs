@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalGetUnappliedNotices - Retrieve the unapplied notices that exist for a participant of calendar entry representing a meeting.
 ---
 ```

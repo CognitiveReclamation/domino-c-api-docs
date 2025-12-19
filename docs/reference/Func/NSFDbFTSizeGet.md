@@ -1,4 +1,4 @@
-##### Function : Full Text Search
+##### Function Group : Full Text Search
 ##### NSFDbFTSizeGet - Get the total size of the full text index.
 ---
 ```

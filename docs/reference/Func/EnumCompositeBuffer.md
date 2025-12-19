@@ -1,4 +1,4 @@
-##### Function : Composite Data
+##### Function Group : Composite Data
 ##### EnumCompositeBuffer - Call action routine for each Composite Data record in a buffer.
 ---
 ```

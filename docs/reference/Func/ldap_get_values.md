@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_get_values - Retrieve the values of a given attribute.
 ---
 ```

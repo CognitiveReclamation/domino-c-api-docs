@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_abandon - Perform an LDAP abandon operation.
 ---
 ```

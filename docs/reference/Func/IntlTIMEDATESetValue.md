@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### IntlTIMEDATESetValue - Set INTL_TIMEDATE_PROPERTY value.
 ---
 ```

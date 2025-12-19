@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFFormulaSummaryItem - Add the item name of a column to a view note's item name list.
 ---
 ```

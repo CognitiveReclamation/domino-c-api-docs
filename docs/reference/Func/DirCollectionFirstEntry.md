@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCollectionFirstEntry - Find the first entry in the hCollection collection. 
 ---
 ```

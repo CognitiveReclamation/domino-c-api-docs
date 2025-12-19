@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### Schedule_GetFirstDetails - Returns the handle to the first detail object for the schedule.
 ---
 ```

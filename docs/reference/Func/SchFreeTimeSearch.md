@@ -1,4 +1,4 @@
-##### Function : 
+##### Function Group : 
 ##### SchFreeTimeSearch - Searches the schedule database (locally or on a specified server) for free time periods common to a specified list of people.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentSetTimeExecutionLimit - Set time limit for Agent execution.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqChkAccessNCMoveReplica - Create a "Check Access for Non-cluster Move Replica Creation" request. 
 ---
 ```

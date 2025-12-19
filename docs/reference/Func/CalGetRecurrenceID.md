@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalGetRecurrenceID - This is a convinience method that returns a RECURRENCE-ID (in UTC time) from a TIMEDATE object.
 ---
 ```

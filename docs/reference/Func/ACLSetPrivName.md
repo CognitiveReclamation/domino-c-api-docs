@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLSetPrivName - Given a privilege number, set the given privilege name.
 ---
 ```

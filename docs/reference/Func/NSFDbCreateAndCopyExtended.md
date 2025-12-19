@@ -1,4 +1,4 @@
-##### Function : Clusters
+##### Function Group : Clusters
 ##### NSFDbCreateAndCopyExtended - Creates a new copy of a database based on the original.
 ---
 ```

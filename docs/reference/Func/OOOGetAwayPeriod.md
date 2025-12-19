@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOGetAwayPeriod - This function returns time parameters that control OOO. 
 ---
 ```

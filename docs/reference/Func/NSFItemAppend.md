@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemAppend - Adds an item (field) to an open note using the item name.
 ---
 ```

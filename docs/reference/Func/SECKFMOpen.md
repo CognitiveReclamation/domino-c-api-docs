@@ -1,4 +1,4 @@
-##### Function : IDs
+##### Function Group : IDs
 ##### SECKFMOpen - Open an ID file.
 ---
 ```

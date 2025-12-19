@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemGetModifiedTime - Get the last modified time for an item.
 ---
 ```

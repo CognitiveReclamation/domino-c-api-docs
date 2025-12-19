@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOGetAlternateAwayLine - This function returns the value the alternate first line.
 ---
 ```

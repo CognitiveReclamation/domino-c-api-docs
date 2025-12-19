@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailAddMessageBodyTextExt - Converts a text file and adds it as body item(s) to a message, allowing use of NLS_INFO structure.
 ---
 ```

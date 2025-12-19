@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbAddItemName - Adds an item to a database's Item Definition Table
 ---
 ```

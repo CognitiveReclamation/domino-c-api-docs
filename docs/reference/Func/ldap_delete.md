@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_delete - Initiate an asynchronous ldap delete operation.
 ---
 ```

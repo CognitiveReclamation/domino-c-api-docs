@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_result2error - Return an error code from an LDAP result message.
 ---
 ```

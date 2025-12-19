@@ -1,4 +1,4 @@
-##### Function : Profile Document
+##### Function Group : Profile Document
 ##### NSFProfileEnum - Enumerates profile documents with the specified profile name.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMConvDefaults - set a Conversion Controls configuration settings to their default values.
 ---
 ```

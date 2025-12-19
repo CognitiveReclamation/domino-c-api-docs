@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemSetNumber - Append an Item of TYPE_NUMBER to a note.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### OSGetIntlSettings - Get international settings.
 ---
 ```

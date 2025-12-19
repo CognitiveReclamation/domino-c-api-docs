@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxCreateDominoPerson - Create an in-memory dominoPerson entry. 
 ---
 ```

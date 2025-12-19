@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFOpenCollectionWithUserNameList - Access a collection of notes using a user name list.
 ---
 ```

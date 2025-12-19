@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEStreamRead - get a buffer from a MIME stream.
 ---
 ```

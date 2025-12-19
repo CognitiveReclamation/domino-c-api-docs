@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqMoveUserInHier - Create a "Move Person in Hierarchy" request. 
 ---
 ```

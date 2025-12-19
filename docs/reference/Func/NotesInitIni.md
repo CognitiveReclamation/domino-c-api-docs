@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesInitIni - * OBSOLETE * Initialize Notes using alternate .ini file.
 ---
 ```

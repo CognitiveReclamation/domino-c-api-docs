@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbModeGet - Check if DBHANDLE refers to database or a directory.
 ---
 ```

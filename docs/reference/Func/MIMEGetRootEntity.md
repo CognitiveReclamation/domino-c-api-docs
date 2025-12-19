@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetRootEntity - Get the root entity of the MIME directory; i.e., the first part in the MIME message.
 ---
 ```

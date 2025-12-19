@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOInit - This function initializes global memory used for the caching of some internal information.
 ---
 ```

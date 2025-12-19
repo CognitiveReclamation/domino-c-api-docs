@@ -1,4 +1,4 @@
-##### Function : Search
+##### Function Group : Search
 ##### NSFQueryDBExt2 - Run Domino Query Language (DQL) queries.
 ---
 ```

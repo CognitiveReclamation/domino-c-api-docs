@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailAddMessageAttachment - Adds a file attachment to a message.
 ---
 ```

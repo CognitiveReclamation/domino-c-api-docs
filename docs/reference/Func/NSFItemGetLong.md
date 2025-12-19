@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemGetLong - Return value of  TYPE_NUMBER item as a LONG.
 ---
 ```

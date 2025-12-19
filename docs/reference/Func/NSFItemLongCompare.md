@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemLongCompare - Compare (long) item to a given (long) value.
 ---
 ```

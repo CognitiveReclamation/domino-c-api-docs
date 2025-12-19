@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsSuperScript - Returns TRUE if the specified FONTID has the SUPERSCRIPT attribute set, FALSE otherwise.
 ---
 ```

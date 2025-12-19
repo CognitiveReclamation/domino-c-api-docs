@@ -1,4 +1,4 @@
-##### Function : IDs
+##### Function Group : IDs
 ##### SECKFMClose - Close an ID file.
 ---
 ```

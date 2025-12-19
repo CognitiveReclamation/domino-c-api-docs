@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetEntityDataSize - Get the data size for a MIME entity.
 ---
 ```

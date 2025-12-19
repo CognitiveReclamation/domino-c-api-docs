@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageRecipient - Returns recipient address of one of the recipients of a message.
 ---
 ```

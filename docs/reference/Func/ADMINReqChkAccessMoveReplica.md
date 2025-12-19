@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqChkAccessMoveReplica - Create a "Check Access for Move Replica Creation" request. 
 ---
 ```

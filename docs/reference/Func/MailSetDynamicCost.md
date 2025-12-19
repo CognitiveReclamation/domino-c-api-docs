@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailSetDynamicCost - Set the dynamic cost for a server.
 ---
 ```

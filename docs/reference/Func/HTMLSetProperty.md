@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLSetProperty - Set rotuine for properties.
 ---
 ```

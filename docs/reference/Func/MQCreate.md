@@ -1,4 +1,4 @@
-##### Function : Message Queues
+##### Function Group : Message Queues
 ##### MQCreate - Create a message queue.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_msgid - Return the message ID associated with the LDAP message.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetTypeFace - get Conversion Controls 'typeface' setting
 ---
 ```

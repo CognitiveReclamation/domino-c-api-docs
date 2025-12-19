@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInSetStatusLine - Set the status string in the specified status line
 ---
 ```

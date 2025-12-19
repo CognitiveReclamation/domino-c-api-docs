@@ -1,4 +1,4 @@
-##### Function : Name & Address Book
+##### Function Group : Name & Address Book
 ##### NABLookupClose - Finish directory lookup operations by closing a NABLookup object. 
 ---
 ```

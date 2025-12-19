@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetImplicitBCC - get Conversion Controls 'implicit BCC' setting.
 ---
 ```

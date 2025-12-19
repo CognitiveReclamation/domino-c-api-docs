@@ -1,4 +1,4 @@
-##### Function : OS File
+##### Function Group : OS File
 ##### OSGetDataDirectory - Get the pathname of the local Domino or Notes data directory.
 ---
 ```

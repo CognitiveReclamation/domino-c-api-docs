@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontGetShadowOffset - Returns the offset of the shadow relative to the text.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMDestroyConvControls - destroy a Conversion Controls context.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Network Send and Receive
+##### Function Group : Network Send and Receive
 ##### NetSend - Sends data over a specified session.
 ---
 ```

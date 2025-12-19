@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECTokenGenerate - Generate a Single Sign-On Token.
 ---
 ```

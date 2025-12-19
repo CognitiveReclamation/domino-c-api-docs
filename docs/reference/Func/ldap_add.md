@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_add - Initiate an asynchronous ldap add operation.
 ---
 ```

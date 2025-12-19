@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### COLLECTIONPOSITIONSIZE - Computes space used by a COLLECTIONPOSITION.
 ---
 ```

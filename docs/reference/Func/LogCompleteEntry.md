@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogCompleteEntry - Allow writing the log entry to disk.
 ---
 ```

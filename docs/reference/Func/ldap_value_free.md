@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_value_free - Free the values retreived by ldap_get_values.
 ---
 ```

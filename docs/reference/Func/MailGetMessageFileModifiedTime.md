@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageFileModifiedTime - Returns the timestamp of last modification time of a message file.
 ---
 ```

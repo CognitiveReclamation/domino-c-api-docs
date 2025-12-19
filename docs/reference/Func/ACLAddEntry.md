@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLAddEntry - Adds an entry to an access control list.
 ---
 ```

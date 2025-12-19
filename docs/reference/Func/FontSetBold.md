@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetBold - Turns on the BOLD attribute in the specified FONTID.
 ---
 ```

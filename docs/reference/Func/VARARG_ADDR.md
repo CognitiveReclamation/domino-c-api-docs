@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### VARARG_ADDR -  Pass elements of a variable argument list by reference.
 ---
 ```

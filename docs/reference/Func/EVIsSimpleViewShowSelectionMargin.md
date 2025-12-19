@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVIsSimpleViewShowSelectionMargin - Returns TRUE if EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_SELECTION_MARGIN flag is set, FALSE otherwise.
 ---
 ```

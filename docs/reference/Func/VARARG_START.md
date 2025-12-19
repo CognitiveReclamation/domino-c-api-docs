@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### VARARG_START - Initialize a variable argument list pointer.
 ---
 ```

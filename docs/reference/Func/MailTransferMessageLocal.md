@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailTransferMessageLocal - Transfers a message to the local Mail Router.
 ---
 ```

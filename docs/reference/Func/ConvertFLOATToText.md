@@ -1,4 +1,4 @@
-##### Function : Number
+##### Function Group : Number
 ##### ConvertFLOATToText - Converts a FLOAT to a character text string.
 ---
 ```

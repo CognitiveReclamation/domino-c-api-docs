@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGFindAddressBookEntry - Finds the NOTEID of a Certifier, Server, or User entry in a given  Address book or Domino Directory (Server's Address book).
 ---
 ```

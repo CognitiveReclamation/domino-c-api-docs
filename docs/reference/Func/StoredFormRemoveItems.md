@@ -1,4 +1,4 @@
-##### Function : Form
+##### Function Group : Form
 ##### StoredFormRemoveItems - Remove items previously added as part of a stored form.
 ---
 ```

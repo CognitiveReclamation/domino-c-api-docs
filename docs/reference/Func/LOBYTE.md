@@ -1,4 +1,4 @@
-##### Function : Data Manipulation
+##### Function Group : Data Manipulation
 ##### LOBYTE - Returns the low-order BYTE of a WORD.
 ---
 ```

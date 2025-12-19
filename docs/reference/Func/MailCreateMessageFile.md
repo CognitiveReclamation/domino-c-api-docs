@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailCreateMessageFile - Creates and opens a new gateway message file.
 ---
 ```

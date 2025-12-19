@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemConvertValueToText - Given its BLOCKID, convert item value to text.
 ---
 ```

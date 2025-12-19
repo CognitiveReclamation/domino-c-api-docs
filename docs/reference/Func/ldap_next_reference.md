@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_next_reference - Get the next reference in the list of references.
 ---
 ```

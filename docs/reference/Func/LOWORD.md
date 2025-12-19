@@ -1,4 +1,4 @@
-##### Function : Data Manipulation
+##### Function Group : Data Manipulation
 ##### LOWORD - Returns the low-order WORD of a DWORD.
 ---
 ```

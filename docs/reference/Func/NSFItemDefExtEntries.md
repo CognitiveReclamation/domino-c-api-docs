@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFItemDefExtEntries - Get the number of items from the extended version of the database's Item Definition Table.
 ---
 ```

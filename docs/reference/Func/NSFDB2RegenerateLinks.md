@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFDB2RegenerateLinks - Verify that all link files exist on the Domino server's data directory.
 ---
 ```

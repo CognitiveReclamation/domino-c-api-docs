@@ -1,4 +1,4 @@
-##### Function : Text List Manipulation
+##### Function Group : Text List Manipulation
 ##### ListGetNumEntries - Returns the number of entries in a text list.
 ---
 ```

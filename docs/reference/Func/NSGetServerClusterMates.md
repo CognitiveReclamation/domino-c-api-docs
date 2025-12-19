@@ -1,4 +1,4 @@
-##### Function : Clusters
+##### Function Group : Clusters
 ##### NSGetServerClusterMates - Returns a list of cluster members, based on input server.
 ---
 ```

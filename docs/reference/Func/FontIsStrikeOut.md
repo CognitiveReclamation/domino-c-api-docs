@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsStrikeOut - Returns TRUE if the specified FONTID has the STRIKEOUT attribute set, FALSE otherwise.
 ---
 ```

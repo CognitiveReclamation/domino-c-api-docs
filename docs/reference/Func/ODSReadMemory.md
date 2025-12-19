@@ -1,4 +1,4 @@
-##### Function : Canonical Format Conversion
+##### Function Group : Canonical Format Conversion
 ##### ODSReadMemory - Convert a structure from canonical format to machine-specific format.
 ---
 ```

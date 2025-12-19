@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFFindByKey - Finds notes using single or multiple sort keys.
 ---
 ```

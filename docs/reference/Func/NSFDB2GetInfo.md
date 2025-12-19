@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDB2GetInfo - Gets the DB2 database information buffer.
 ---
 ```

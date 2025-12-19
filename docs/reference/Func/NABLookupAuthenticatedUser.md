@@ -1,4 +1,4 @@
-##### Function : Name & Address Book
+##### Function Group : Name & Address Book
 ##### NABLookupAuthenticatedUser - Lookup an authenticated user in the directory.
 ---
 ```

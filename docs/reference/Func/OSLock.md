@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSLock - Lock an object and return a type-cast pointer to it.
 ---
 ```

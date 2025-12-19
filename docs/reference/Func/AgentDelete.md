@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentDelete - Delete an Agent
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Basic Encoding Rules
+##### Function Group : Basic Encoding Rules
 ##### ber_bvdup - Creates a new copy of a berval structure based on the original.
 ---
 ```

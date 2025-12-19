@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemGetTextListEntries - Return number of entries in TYPE_TEXT_LIST item.
 ---
 ```

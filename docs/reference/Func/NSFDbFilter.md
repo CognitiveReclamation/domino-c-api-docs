@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbFilter - Run the periodic filter on the database.
 ---
 ```

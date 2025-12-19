@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentQueryStdoutBuffer - Returns a Handle to redirected LotusScript Agent output.
 ---
 ```

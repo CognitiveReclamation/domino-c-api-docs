@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCreateExtendedWithOptions - Creates a new Domino NSF or DB2 database with additional options.
 ---
 ```

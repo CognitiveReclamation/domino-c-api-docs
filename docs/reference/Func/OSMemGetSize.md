@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemGetSize - Get the size of a Domino memory object.
 ---
 ```

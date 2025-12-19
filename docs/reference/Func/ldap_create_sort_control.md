@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_create_sort_control - Create and encode the server-side sort control.
 ---
 ```

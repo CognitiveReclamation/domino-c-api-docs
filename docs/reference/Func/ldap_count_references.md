@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_count_references - Get the number of references contained in a chain of results.
 ---
 ```

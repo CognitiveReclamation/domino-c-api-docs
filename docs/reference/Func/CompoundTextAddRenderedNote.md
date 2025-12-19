@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextAddRenderedNote - Renders a note into Composite Data format and adds it to a CompoundText context.
 ---
 ```

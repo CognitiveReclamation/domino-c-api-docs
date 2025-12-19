@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteSignExt - Sign all or specific items in a note and append a signature item to the note.
 ---
 ```

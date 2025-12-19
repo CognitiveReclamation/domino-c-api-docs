@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_controls_free - Dispose of an array of controls.
 ---
 ```

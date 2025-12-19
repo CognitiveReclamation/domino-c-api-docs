@@ -1,4 +1,4 @@
-##### Function : Server
+##### Function Group : Server
 ##### ClientRunServerAgent - Execute an agent on the server.
 ---
 ```

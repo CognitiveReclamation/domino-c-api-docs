@@ -1,4 +1,4 @@
-##### Function : Miscellaneous
+##### Function Group : Miscellaneous
 ##### NOBLK - Extract the status code flag values from the status code.
 ---
 ```

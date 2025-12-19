@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalNoticeAction - Process a calendar notice.
 ---
 ```

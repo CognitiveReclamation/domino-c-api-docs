@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailExtractMessageAttachment - Extracts a file attachment from a message into a disk file.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableFlags - Returns a WORD containing the Flag settings for the specified ID Table.
 ---
 ```

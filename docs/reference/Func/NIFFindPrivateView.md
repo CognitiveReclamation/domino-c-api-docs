@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### NIFFindPrivateView - Returns the note ID of the specified private view or folder
 ---
 ```

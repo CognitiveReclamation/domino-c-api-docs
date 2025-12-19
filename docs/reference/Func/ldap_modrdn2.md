@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_modrdn2 - Initiate an asynchronous ldap modify RDN operation.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeDateDifferenceFloat - Floating-point difference between two TIMEDATE values.
 ---
 ```

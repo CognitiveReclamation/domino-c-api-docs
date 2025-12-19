@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### FolderDocRemove - Removes the specified document(s) from a folder.
 ---
 ```

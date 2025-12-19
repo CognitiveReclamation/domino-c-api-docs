@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDInsertTable - Insert a given set of IDs into an ID Table.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGCrossCertifyID - Cross-certify an ID by a different organization
 ---
 ```

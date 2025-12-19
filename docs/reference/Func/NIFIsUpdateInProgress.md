@@ -1,4 +1,4 @@
-##### Function : NIF
+##### Function Group : NIF
 ##### NIFIsUpdateInProgress - Checks and returns TRUE if a NIF update is in progress.
 ---
 ```

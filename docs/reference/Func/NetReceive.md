@@ -1,4 +1,4 @@
-##### Function : Network Send and Receive
+##### Function Group : Network Send and Receive
 ##### NetReceive - Receives data from a remote system.
 ---
 ```

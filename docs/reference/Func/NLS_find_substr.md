@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_find_substr - Search a string for a given substring.
 ---
 ```

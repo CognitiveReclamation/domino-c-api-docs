@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbInfoModify - Modifies a specified piece of information in the database information buffer.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxSetFlags - Sets the flags for directory operations. 
 ---
 ```

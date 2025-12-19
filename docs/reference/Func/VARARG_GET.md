@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### VARARG_GET - Retrieve an argument from a variable argument list.
 ---
 ```

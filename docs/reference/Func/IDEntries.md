@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDEntries - Returns the number of note IDs in the specified ID Table.
 ---
 ```

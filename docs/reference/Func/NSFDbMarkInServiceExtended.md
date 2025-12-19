@@ -1,4 +1,4 @@
-##### Function : Clusters
+##### Function Group : Clusters
 ##### NSFDbMarkInServiceExtended - Marks a database in service for remote user sessions.
 ---
 ```

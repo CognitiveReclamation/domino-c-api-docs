@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetMultNoteInfo - Get information for a number documents in a database from their note ids in a single call.
 ---
 ```

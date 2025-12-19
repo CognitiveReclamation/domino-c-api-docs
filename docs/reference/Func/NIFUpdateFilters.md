@@ -1,4 +1,4 @@
-##### Function : index
+##### Function Group : index
 ##### NIFUpdateFilters - Check whether a collection that is open on a remote server is up-to-date.
 ---
 ```

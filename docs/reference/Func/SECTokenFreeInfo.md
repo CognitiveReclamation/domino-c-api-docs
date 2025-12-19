@@ -1,4 +1,4 @@
-##### Function : SSO
+##### Function Group : SSO
 ##### SECTokenFreeInfo - Free information returned about a specific SSO token by SECTokenListGenerate(), SECTokenListValidate(), SECTokenValidate2()
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFComputeStart - Perform some initialization prior to formula evaluation.
 ---
 ```

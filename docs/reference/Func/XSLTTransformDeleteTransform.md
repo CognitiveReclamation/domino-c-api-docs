@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### XSLTTransformDeleteTransform - Delete this XSLT Tranform
 ---
 ```

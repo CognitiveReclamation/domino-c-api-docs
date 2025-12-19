@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogEnumActivityStream - Enumerates the set of server activity records in an activity logging stream
 ---
 ```

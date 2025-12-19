@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCopyNoteExt - Copy a single note from one database to another.
 ---
 ```

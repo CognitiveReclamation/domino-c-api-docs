@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_sslinit - Initializes a session with an LDAP server.
 ---
 ```

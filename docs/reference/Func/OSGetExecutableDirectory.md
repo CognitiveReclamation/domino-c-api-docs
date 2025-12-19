@@ -1,4 +1,4 @@
-##### Function : OS File
+##### Function Group : OS File
 ##### OSGetExecutableDirectory - Get the pathname of the local Domino or Notes Executable directory.
 ---
 ```

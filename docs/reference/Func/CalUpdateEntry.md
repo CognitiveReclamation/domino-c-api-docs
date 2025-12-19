@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalUpdateEntry - This will modify an existing calendar entry.
 ---
 ```

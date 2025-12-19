@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailIsNonDeliveryReport - Returns TRUE if message is a Non-Delivery Report.
 ---
 ```

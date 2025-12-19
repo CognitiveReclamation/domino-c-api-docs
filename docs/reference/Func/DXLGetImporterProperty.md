@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### DXLGetImporterProperty - Get DXL importer property
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : OS Blocks
+##### Function Group : OS Blocks
 ##### OSLockBlock - Locks BLOCKID and returns typed pointer to the data.
 ---
 ```

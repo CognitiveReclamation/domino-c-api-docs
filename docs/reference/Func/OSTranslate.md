@@ -1,4 +1,4 @@
-##### Function : OS Strings
+##### Function Group : OS Strings
 ##### OSTranslate - Translates a string to/from the native character set and LMBCS.
 ---
 ```

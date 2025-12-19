@@ -1,4 +1,4 @@
-##### Function : User
+##### Function Group : User
 ##### SECKFMGetPublicKey - Get the certified public key for a  user.
 ---
 ```

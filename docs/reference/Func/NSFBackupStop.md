@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupStop - Halt the backup of a database.
 ---
 ```

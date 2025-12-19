@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLConvertNote - convert notes to HTML
 ---
 ```

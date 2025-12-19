@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_first_reference - Get the first reference in the list of references.
 ---
 ```

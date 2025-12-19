@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCreateNoteID - Allocate a Note ID.
 ---
 ```

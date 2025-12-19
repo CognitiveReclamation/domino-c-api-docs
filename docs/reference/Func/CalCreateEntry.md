@@ -1,4 +1,4 @@
-##### Function : iCalendar
+##### Function Group : iCalendar
 ##### CalCreateEntry - Creates a calendar entry.
 ---
 ```

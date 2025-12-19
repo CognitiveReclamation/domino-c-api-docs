@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxAlloc2 - Allocates a directory context for performing directory operations. 
 ---
 ```

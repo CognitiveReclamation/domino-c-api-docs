@@ -1,4 +1,4 @@
-##### Function : Events
+##### Function Group : Events
 ##### EventRegisterEventRequest - Specify the type and severity of events an event consumer will process.
 ---
 ```

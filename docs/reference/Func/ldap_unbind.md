@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_unbind - Close all open connections associated with the LDAP session ID.
 ---
 ```

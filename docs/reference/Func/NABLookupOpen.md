@@ -1,4 +1,4 @@
-##### Function : Name & Address Book
+##### Function Group : Name & Address Book
 ##### NABLookupOpen - Prepare to do directory lookup operations by creating a NABLookup object.
 ---
 ```

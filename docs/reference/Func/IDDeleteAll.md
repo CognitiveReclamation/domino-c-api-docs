@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDDeleteAll - Deletes all IDs from an ID Table.
 ---
 ```

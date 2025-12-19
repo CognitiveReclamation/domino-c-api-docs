@@ -1,4 +1,4 @@
-##### Function : Conversion
+##### Function Group : Conversion
 ##### ConvertNotesBitmapRead - Converts a Domino Bitmap
 ---
 ```

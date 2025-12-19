@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFGetSummaryValue - Get a text item value from a Summary Buffer.
 ---
 ```

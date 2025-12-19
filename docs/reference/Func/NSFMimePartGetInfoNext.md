@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartGetInfoNext - get information about a subsequent named MIME part item.
 ---
 ```

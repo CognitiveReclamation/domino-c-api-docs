@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFQueryDBAddArgs - Build a list of values to input into a Domino Query Language (DQL) query.
 ---
 ```

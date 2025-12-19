@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageItemTimeDate - Returns the value of a time/date header item.
 ---
 ```

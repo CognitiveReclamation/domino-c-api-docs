@@ -1,4 +1,4 @@
-##### Function : Profile Document
+##### Function Group : Profile Document
 ##### SECAttachIdFileToDB - Attach an ID file to a profile note.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECValidateAccessToken - Validates a signed JWT access token.
 ---
 ```

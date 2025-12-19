@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInSecondsHaveElapsed - Determine if a number of seconds has elapsed.
 ---
 ```

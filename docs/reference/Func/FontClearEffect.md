@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearEffect - Turns off the EFFECT attribute in the specified FONTID.
 ---
 ```

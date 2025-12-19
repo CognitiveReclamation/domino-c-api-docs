@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogEventText - Same as LogEvent, but first argument is a string, not an ID.
 ---
 ```

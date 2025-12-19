@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_result - Obtain the result of a previous asynchronously initiated operation.
 ---
 ```

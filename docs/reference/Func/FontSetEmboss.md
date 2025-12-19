@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetEmboss - Turns on the EMBOSS attribute in the specified FONTID.
 ---
 ```

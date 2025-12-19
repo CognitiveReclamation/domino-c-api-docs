@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetOptions - Retrieve database option flags.
 ---
 ```

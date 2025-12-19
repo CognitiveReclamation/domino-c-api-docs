@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSSetEnvironmentVariable - Set an environment variable string.
 ---
 ```

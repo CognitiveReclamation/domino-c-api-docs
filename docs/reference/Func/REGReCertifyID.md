@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGReCertifyID - Re-certify the ID file.
 ---
 ```

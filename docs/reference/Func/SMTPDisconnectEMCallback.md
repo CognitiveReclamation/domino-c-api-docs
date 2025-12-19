@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### SMTPDisconnectEMCallback - Extension Manager callback for EM_SMTPDISCONNECT
 ---
 ```

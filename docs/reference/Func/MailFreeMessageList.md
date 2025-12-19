@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailFreeMessageList - Unlocks and frees an in-memory message list.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : IDs
+##### Function Group : IDs
 ##### PKCS12_ImportFileToIDFile - Insert the certificates and keys from a PKCS 12 file into an ID file.
 ---
 ```

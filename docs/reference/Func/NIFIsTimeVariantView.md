@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFIsTimeVariantView - Check whether a view is a time variant view.
 ---
 ```

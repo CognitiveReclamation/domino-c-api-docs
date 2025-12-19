@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemoryGetSize - Get size of an MEMHANDLE object
 ---
 ```

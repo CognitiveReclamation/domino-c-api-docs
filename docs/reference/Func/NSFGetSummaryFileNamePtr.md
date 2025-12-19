@@ -1,4 +1,4 @@
-##### Function : Replica Info
+##### Function Group : Replica Info
 ##### NSFGetSummaryFileNamePtr - Returns the database filename for a specific entry in the replication history summary.
 ---
 ```

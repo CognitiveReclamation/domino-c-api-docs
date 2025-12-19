@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### EMRegister - Register callback routine for specific NSF calls.
 ---
 ```

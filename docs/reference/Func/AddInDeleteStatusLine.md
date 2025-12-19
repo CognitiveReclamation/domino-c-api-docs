@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInDeleteStatusLine - Deletes an existing server add-in task status line
 ---
 ```

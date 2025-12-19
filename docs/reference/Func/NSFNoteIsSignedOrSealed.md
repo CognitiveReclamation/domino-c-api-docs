@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteIsSignedOrSealed - Determines if note is signed and/or sealed.
 ---
 ```

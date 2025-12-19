@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### OSGetNativeCLS - Returns an NLS_INFO struct containing information about the native (machine-specific) character set.
 ---
 ```

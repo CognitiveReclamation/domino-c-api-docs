@@ -1,4 +1,4 @@
-##### Function : SSO
+##### Function Group : SSO
 ##### SECCreateTokenListEntry - Allocate a new entry that can be inserted into a Single Sign-On  token list.
 ---
 ```

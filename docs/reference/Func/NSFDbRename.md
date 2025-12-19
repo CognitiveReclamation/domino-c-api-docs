@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbRename - Rename a local database or template file name.
 ---
 ```

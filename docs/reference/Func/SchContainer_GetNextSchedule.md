@@ -1,4 +1,4 @@
-##### Function : Calendaring and Scheduling
+##### Function Group : Calendaring and Scheduling
 ##### SchContainer_GetNextSchedule - Get a handle to the next schedule object.
 ---
 ```

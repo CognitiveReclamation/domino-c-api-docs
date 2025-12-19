@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFGetFirstLogToArchive - Get the first log file waiting to be archived.
 ---
 ```

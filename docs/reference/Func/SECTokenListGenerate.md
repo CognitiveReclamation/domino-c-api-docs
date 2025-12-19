@@ -1,4 +1,4 @@
-##### Function : SSO
+##### Function Group : SSO
 ##### SECTokenListGenerate - create SSO tokens
 ---
 ```

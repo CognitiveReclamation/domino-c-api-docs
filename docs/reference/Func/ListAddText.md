@@ -1,4 +1,4 @@
-##### Function : Text List Manipulation
+##### Function Group : Text List Manipulation
 ##### ListAddText - Add a string to a empty text list entry.
 ---
 ```

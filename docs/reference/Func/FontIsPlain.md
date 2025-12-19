@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontIsPlain - Returns TRUE if none of the style attibutes (BOLD, ITALIC, etc.) are set in the specified FONTID, FALSE otherwise.
 ---
 ```

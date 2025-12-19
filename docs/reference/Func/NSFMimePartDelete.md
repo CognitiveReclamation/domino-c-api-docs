@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartDelete - delete a TYPE_MIME_PART item from a note.
 ---
 ```

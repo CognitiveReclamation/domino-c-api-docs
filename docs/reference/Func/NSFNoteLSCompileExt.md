@@ -1,4 +1,4 @@
-##### Function : LotusScript
+##### Function Group : LotusScript
 ##### NSFNoteLSCompileExt - Extended form of NSFNoteLSCompile
 ---
 ```

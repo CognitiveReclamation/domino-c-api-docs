@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesLibraryMain - * OBSOLETE * Provide the address of a library initialization routine to Notes.  For NLM applications only.
 ---
 ```

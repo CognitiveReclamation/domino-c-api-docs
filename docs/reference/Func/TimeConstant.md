@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeConstant - Sets a TIMEDATE value to one of a set of known constants.
 ---
 ```

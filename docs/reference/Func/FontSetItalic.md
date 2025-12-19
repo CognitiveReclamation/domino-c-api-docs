@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetItalic - Turns on the ITALIC attribute in the specified FONTID.
 ---
 ```

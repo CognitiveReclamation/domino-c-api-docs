@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### REGNewUser - Registers a new user.
 ---
 ```

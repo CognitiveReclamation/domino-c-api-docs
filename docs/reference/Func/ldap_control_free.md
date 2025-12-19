@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_control_free - Dispose of a single control.
 ---
 ```

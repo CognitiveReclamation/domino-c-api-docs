@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityContentID - get the string for the Content-ID header; returns everything after the field name, colon.
 ---
 ```

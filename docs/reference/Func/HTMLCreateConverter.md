@@ -1,4 +1,4 @@
-##### Function : HTML
+##### Function Group : HTML
 ##### HTMLCreateConverter - Create new converter object.
 ---
 ```

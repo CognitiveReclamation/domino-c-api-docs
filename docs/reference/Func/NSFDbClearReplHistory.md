@@ -1,4 +1,4 @@
-##### Function : Replica Info
+##### Function Group : Replica Info
 ##### NSFDbClearReplHistory - Clear database replication history
 ---
 ```

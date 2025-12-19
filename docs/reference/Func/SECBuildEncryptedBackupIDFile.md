@@ -1,4 +1,4 @@
-##### Function : Recovery
+##### Function Group : Recovery
 ##### SECBuildEncryptedBackupIDFile - Create a backup copy of the ID file and return the respository name of where it should be mailed to.
 ---
 ```

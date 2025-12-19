@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteSign - Appends a digital signature to a note.
 ---
 ```

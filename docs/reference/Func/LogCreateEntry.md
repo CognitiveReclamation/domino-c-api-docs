@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogCreateEntry - Create a new log entry.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### DT_SET_STYLE - Stores the style value in DTFlags
 ---
 ```

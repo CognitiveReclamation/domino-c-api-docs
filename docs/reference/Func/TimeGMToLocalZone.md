@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeGMToLocalZone - Expand TIMEDATE using another time zone value.
 ---
 ```

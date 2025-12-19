@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogCloseActivityStream - Close an activity logging stream
 ---
 ```

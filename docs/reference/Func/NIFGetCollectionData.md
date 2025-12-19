@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFGetCollectionData - Get information about the collection
 ---
 ```

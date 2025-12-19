@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetNotes - Get database note information with several callback routines.
 ---
 ```

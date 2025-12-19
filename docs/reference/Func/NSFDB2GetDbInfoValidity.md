@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFDB2GetDbInfoValidity - Validate NSFDB2 database information.
 ---
 ```

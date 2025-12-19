@@ -1,4 +1,4 @@
-##### Function : Events
+##### Function Group : Events
 ##### EventQueuePut - Place an event in an event queue.
 ---
 ```

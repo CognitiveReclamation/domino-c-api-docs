@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEStreamRewind - rewind the MIME stream to the beginning.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeGMToLocal - Convert TIMEDATE to year, month, day, etc..
 ---
 ```

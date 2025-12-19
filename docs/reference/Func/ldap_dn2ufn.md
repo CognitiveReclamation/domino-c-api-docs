@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_dn2ufn - Convert the distinguished name into a more "user friendly" format.
 ---
 ```

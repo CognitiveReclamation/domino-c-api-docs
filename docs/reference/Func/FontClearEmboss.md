@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearEmboss - Turns off the EMBOSS attribute in the specified FONTID.
 ---
 ```

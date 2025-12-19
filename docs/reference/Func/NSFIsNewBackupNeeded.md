@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFIsNewBackupNeeded - Check if the specified file needs a new backup.
 ---
 ```

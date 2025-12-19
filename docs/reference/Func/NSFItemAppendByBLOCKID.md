@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemAppendByBLOCKID - Adds an item value to a note by BLOCKID.
 ---
 ```

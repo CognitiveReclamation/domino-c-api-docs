@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_goto_next_word_start - Advances a pointer to the start of the next word in a string.
 ---
 ```

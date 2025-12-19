@@ -1,4 +1,4 @@
-##### Function : Item Conversion
+##### Function Group : Item Conversion
 ##### ConvertItemToCompositeExt - Converts text item to composite item, allowing use of NLS_INFO structure.
 ---
 ```

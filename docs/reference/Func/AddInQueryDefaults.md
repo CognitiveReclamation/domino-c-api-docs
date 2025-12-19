@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInQueryDefaults - Get addin task's module handle and default status line
 ---
 ```

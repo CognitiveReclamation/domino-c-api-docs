@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### NAME_ERROR - Check for naming error.
 ---
 ```

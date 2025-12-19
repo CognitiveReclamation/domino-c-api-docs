@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFReadEntries - Reads information about entries in a collection.
 ---
 ```

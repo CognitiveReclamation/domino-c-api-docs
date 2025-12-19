@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_explode_rdn - Break up a relative distinguished name into its component parts.
 ---
 ```

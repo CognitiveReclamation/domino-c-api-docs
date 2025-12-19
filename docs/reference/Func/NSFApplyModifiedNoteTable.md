@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFApplyModifiedNoteTable - Apply table of modified notes to an unread list.
 ---
 ```

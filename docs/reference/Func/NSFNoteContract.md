@@ -1,4 +1,4 @@
-##### Function : Data Manipulation
+##### Function Group : Data Manipulation
 ##### NSFNoteContract - Compress range/list types in a note to simple data types.
 ---
 ```

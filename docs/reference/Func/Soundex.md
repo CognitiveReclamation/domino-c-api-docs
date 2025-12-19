@@ -1,4 +1,4 @@
-##### Function : String
+##### Function Group : String
 ##### Soundex - Convert a string into its Soundex equivalent.
 ---
 ```

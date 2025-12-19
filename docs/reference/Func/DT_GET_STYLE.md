@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### DT_GET_STYLE - Retrieves the style value from DTFlags
 ---
 ```

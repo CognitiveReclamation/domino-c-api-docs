@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemScan - Calls action routine for each item found in a note.
 ---
 ```

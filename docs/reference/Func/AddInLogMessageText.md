@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInLogMessageText - Format and write a message to the log file.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Clusters
+##### Function Group : Clusters
 ##### NSFDbMarkOutOfService - Marks a database out of service.
 ---
 ```

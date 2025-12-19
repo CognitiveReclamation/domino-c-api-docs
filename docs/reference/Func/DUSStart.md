@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSStart - Initializes the DUS (Domino Upgrade Services) environment.
 ---
 ```

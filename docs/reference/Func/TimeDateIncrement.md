@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeDateIncrement - Increment binary TIMEDATE value.
 ---
 ```

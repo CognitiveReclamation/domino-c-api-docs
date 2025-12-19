@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSSetEnvironmentInt - Set an "integer" environment variable.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailOpenMessageFile - Opens a gateway's outbound message file.
 ---
 ```

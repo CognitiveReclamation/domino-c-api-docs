@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFGetAllFolderChanges - Get all folder changes.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : OS
+##### Function Group : OS
 ##### OSPathAddTrailingPathSeparator - Adds a trailing path separator for a given OS path. 
 ---
 ```

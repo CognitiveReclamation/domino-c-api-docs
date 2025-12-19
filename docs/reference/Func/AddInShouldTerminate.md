@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInShouldTerminate - Check for termination condition.
 ---
 ```

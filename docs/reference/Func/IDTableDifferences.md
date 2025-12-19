@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableDifferences - Determine the changes to make to table 1 same as table 2
 ---
 ```

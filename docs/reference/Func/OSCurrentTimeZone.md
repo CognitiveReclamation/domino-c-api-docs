@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### OSCurrentTimeZone - Get current time zone and daylight saving state.
 ---
 ```

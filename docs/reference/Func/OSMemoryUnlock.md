@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemoryUnlock - Unlock a memory object
 ---
 ```

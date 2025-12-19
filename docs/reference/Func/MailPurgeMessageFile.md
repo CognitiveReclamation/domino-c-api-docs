@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailPurgeMessageFile - Purges a message file of deleted message pointers.
 ---
 ```

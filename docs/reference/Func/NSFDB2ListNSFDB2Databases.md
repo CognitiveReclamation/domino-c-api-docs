@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDB2ListNSFDB2Databases - Provides a list of all NSFDB2 databases.  
 ---
 ```

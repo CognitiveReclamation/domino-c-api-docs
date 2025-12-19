@@ -1,4 +1,4 @@
-##### Function : User Registration
+##### Function Group : User Registration
 ##### SECGetSSONameMappingConfig - Get name mapping information from an SSO configuration Document.
 ---
 ```

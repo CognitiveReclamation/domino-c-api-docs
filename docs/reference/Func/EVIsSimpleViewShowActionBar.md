@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVIsSimpleViewShowActionBar - Returns TRUE if EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_ACTION_BAR flag is set, FALSE otherwise.
 ---
 ```

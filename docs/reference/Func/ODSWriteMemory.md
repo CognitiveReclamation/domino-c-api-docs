@@ -1,4 +1,4 @@
-##### Function : Canonical Format Conversion
+##### Function Group : Canonical Format Conversion
 ##### ODSWriteMemory - Convert a structure from machine-specific format to canonical format.
 ---
 ```

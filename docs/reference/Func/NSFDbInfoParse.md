@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbInfoParse - Gets a specified piece of information from the database information buffer.
 ---
 ```

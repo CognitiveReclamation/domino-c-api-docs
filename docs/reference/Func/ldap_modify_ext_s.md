@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_modify_ext_s - Synchronously modify an existing LDAP entry with controls.
 ---
 ```

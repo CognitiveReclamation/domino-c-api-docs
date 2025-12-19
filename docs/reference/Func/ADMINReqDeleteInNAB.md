@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqDeleteInNAB - Create a "Delete in Address Book" request.
 ---
 ```

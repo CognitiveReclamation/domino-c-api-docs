@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCloseSession - Close an open database and the session to the server.
 ---
 ```

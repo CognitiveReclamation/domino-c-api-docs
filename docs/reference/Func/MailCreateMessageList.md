@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailCreateMessageList - Scans a message file and creates an in-memory message list.
 ---
 ```

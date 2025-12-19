@@ -1,4 +1,4 @@
-##### Function : ID
+##### Function Group : ID
 ##### SECKFMGetUserInfo - Get user access information for given key file.
 ---
 ```

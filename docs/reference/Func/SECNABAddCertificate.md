@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### SECNABAddCertificate - Add certificate to an open note.
 ---
 ```

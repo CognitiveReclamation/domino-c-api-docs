@@ -1,4 +1,4 @@
-##### Function : Recovery
+##### Function Group : Recovery
 ##### SECMailRecoveryID - Mail a backup ID file based on the recovery information stored in an id file
 ---
 ```

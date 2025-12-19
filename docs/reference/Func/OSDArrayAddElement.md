@@ -1,4 +1,4 @@
-##### Function : Dynamic Array
+##### Function Group : Dynamic Array
 ##### OSDArrayAddElement - Add an element to a dynamic array.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### NSFDbGetNamesList - Returns a Handle to a NAMES_LIST structure.
 ---
 ```

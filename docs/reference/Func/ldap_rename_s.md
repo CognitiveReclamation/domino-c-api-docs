@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_rename_s - Initiate a synchronous ldap modify DN operation.
 ---
 ```

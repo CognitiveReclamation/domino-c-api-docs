@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### NAMEGetAddressBooks - Get list of Address books in use locally or Domino Directories on a server
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetInternetDomain - get Conversion Controls 'internet domain' setting
 ---
 ```

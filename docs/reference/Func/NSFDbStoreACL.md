@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbStoreACL - Stores an access control list in a database.
 ---
 ```

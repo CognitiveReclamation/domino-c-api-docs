@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirEntryGetItem - Get the value(s) of an item in an entry based on the item index. 
 ---
 ```

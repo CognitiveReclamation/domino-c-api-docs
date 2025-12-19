@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_parse_extended_result - Check for an error of an asynchronous function.
 ---
 ```

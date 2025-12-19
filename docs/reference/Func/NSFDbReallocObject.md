@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbReallocObject - Re-allocate an object to change its size.
 ---
 ```

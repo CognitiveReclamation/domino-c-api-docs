@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailCreateBodyItem - Creates an empty in-memory text Body item.
 ---
 ```

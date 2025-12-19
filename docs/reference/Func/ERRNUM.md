@@ -1,4 +1,4 @@
-##### Function : Error Handling
+##### Function Group : Error Handling
 ##### ERRNUM - Error code specific to the package portion of STATUS error code .
 ---
 ```

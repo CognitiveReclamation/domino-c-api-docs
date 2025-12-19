@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_goto_prev - Moves a pointer back one character in a string.
 ---
 ```

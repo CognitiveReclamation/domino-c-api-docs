@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetKeepTabs - set Conversion Controls 'keep tabs' setting.
 ---
 ```

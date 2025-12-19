@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFFindByName - Finds notes using the collection's primary sort key.
 ---
 ```

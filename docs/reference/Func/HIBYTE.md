@@ -1,4 +1,4 @@
-##### Function : Data Manipulation
+##### Function Group : Data Manipulation
 ##### HIBYTE - Returns the high-order BYTE of a WORD.
 ---
 ```

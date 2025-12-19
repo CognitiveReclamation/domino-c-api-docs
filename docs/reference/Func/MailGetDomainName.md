@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetDomainName - Returns the domain name of the local IBM Domino Server.
 ---
 ```

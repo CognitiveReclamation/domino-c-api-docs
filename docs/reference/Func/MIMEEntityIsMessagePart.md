@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEEntityIsMessagePart - test input MIME entity to determine if it is a 'message' content type with child entities.
 ---
 ```

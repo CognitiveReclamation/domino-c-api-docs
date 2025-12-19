@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextAssimilateItem - Assimilates one or more TYPE_COMPOSITE items into a CompoundText context.
 ---
 ```

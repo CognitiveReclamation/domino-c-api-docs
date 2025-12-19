@@ -1,4 +1,4 @@
-##### Function : SSO
+##### Function Group : SSO
 ##### SECTokenListFree - Free all SSO tokens in the list created by SECTokenListGenerate()
 ---
 ```

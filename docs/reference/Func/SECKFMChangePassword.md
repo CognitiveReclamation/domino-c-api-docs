@@ -1,4 +1,4 @@
-##### Function : User
+##### Function Group : User
 ##### SECKFMChangePassword - Change the password in the specified ID file.
 ---
 ```

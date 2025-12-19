@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbFreeObject - Free the space used by an object in a database file.
 ---
 ```

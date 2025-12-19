@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### SetParamNoteID - Set the NoteID.
 ---
 ```

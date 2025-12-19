@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbModifiedTime - Get a database's data/non-data last modified times.
 ---
 ```

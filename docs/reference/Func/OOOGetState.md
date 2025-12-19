@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOGetState - This function returns the version (agent, service) and the state (disabled, enabled) of the out of office functionality.
 ---
 ```

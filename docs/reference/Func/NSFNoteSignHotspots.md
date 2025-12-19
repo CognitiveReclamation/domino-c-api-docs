@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteSignHotspots - Sign the source and object code associated with the hotspots on a document.
 ---
 ```

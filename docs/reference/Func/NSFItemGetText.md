@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemGetText - Get the value of  a TYPE_TEXT item.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteSetInfo - Sets the specified value of in-memory note header.
 ---
 ```

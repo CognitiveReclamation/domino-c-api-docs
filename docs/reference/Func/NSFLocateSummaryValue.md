@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFLocateSummaryValue - Get any item value in a Summary Buffer.
 ---
 ```

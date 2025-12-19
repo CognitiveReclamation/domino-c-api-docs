@@ -1,4 +1,4 @@
-##### Function : Rich Text
+##### Function Group : Rich Text
 ##### EVSetSimpleViewShowActionBar - Sets the EMBEDDEDVIEW_FLAG_SIMPLE_VIEW_SHOW_ACTION_BAR flag.
 ---
 ```

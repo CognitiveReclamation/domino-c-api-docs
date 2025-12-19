@@ -1,4 +1,4 @@
-##### Function : Log
+##### Function Group : Log
 ##### LogAddTextlistItem - Add text to a text list in a log entry.
 ---
 ```

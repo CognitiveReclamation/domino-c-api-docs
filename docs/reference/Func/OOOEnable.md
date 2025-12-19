@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOEnable - This function changes the state of  the OOO functionality as indicated by the bState variable.
 ---
 ```

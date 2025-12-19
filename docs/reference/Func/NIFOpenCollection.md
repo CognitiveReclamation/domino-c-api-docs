@@ -1,4 +1,4 @@
-##### Function : Views
+##### Function Group : Views
 ##### NIFOpenCollection - Access a collection of notes using a view or folder.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeExtractLocal - Converts a TIMEDATE value to just a time or a date.
 ---
 ```

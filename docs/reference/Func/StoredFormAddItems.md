@@ -1,4 +1,4 @@
-##### Function : Form
+##### Function Group : Form
 ##### StoredFormAddItems - Add form and subform design note items to a data note to support "store form with note" functionality.
 ---
 ```

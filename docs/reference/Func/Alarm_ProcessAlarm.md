@@ -1,4 +1,4 @@
-##### Function : Alarms
+##### Function Group : Alarms
 ##### Alarm_ProcessAlarm - Indicate alarm has been processed.
 ---
 ```

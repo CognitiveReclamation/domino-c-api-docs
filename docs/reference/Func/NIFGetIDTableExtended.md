@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### NIFGetIDTableExtended - Add all notes of given collection into an ID Table
 ---
 ```

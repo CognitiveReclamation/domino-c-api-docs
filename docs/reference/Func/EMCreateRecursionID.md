@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### EMCreateRecursionID - Returns a recursion ID for use with EMRegister().
 ---
 ```

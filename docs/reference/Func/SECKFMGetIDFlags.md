@@ -1,4 +1,4 @@
-##### Function : ID
+##### Function Group : ID
 ##### SECKFMGetIDFlags - Get ID flags information associated to keyfile context.
 ---
 ```

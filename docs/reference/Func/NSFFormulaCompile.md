@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFFormulaCompile - Compiles a formula into binary form.
 ---
 ```

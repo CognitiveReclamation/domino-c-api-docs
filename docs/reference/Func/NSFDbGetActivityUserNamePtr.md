@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetActivityUserNamePtr - Returns the user name for a specific entry in the database's user session activity array.
 ---
 ```

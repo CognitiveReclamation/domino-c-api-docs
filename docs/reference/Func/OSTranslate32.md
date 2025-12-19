@@ -1,4 +1,4 @@
-##### Function : OS Strings
+##### Function Group : OS Strings
 ##### OSTranslate32 - Translate a string between the specified character set and Lotus Multi-Byte Character Set (LMBCS) just like OSTranslate.
 ---
 ```

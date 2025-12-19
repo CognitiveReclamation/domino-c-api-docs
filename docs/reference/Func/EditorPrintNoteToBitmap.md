@@ -1,4 +1,4 @@
-##### Function : Edit Fax
+##### Function Group : Edit Fax
 ##### EditorPrintNoteToBitmap - An Editfax API - rendering a note to a FAX bitmap
 ---
 ```

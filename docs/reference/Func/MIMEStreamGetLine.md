@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEStreamGetLine - Get a line from a MIME stream.
 ---
 ```

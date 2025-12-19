@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableSplitDeleted - Splits out deleted noteIDs from the source table and returns the deleted IDs as an output.
 ---
 ```

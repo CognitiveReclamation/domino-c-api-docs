@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_goto_next_break - Advance a pointer to the byte following the next word break in a string.
 ---
 ```

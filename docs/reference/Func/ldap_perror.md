@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_perror - Verify a result string is from an LDAP error.
 ---
 ```

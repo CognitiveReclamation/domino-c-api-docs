@@ -1,4 +1,4 @@
-##### Function : Agents
+##### Function Group : Agents
 ##### AgentIsEnabled - Return enabled status of an Agent.
 ---
 ```

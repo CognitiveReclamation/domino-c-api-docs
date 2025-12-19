@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLIsPrivSet - Returns whether a given bit has been set in an ACL_PRIVILEGES structure.
 ---
 ```

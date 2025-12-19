@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSRetrieveGroupsEx - Returns information about the groups in a group or in a filter search result.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Text List Manipulation
+##### Function Group : Text List Manipulation
 ##### ListRemoveEntry - Remove an entry from a text list.
 ---
 ```

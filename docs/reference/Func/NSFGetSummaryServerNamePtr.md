@@ -1,4 +1,4 @@
-##### Function : Replica Info
+##### Function Group : Replica Info
 ##### NSFGetSummaryServerNamePtr - Returns the server name for a specific entry in the replication history summary.
 ---
 ```

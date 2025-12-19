@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### NAMEGetModifiedTime - Get last modified time of Address book(s)
 ---
 ```

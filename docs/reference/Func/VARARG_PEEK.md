@@ -1,4 +1,4 @@
-##### Function : Extension Manager
+##### Function Group : Extension Manager
 ##### VARARG_PEEK - Peek at an argument from a variable argument list (no advance).
 ---
 ```

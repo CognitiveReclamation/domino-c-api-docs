@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearBold - Turns off the BOLD attribute in the specified FONTID.
 ---
 ```

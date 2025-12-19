@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### FolderDocAdd - Adds document(s) to a folder.
 ---
 ```

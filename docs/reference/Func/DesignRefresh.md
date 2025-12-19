@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### DesignRefresh - Refresh a database design from a server's templates.
 ---
 ```

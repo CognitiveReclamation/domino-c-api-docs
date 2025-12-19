@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInSetStatusText - Set the status string of a Server Add-in task's default status line.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Security
+##### Function Group : Security
 ##### SECidvResetUserPassword - Set a password associated with a user's ID file stored in the ID vault. 
 ---
 ```

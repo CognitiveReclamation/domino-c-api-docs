@@ -1,4 +1,4 @@
-##### Function : Recovery
+##### Function Group : Recovery
 ##### SECGetRecoveryInfo - Extract the recovery information from a certifier record or a certifier hKFC.
 ---
 ```

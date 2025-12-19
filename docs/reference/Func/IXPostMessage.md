@@ -1,4 +1,4 @@
-##### Function : Signal Handler
+##### Function Group : Signal Handler
 ##### IXPostMessage - Place a text string in the Workstation's Status Bar.
 ---
 ```

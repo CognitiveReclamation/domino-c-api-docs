@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageBody - Returns a copy of the Body field text from an open message.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMGetNotesDomain - get Conversion Controls 'Notes domain' setting
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteOpenByUNID - Opens a note, given the note's Universal Note ID.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextAssimilateFile - Assimilates contents of a CD file into a CompoundText context.
 ---
 ```

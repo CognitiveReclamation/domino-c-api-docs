@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteHardDelete - Hard deletes a soft deleted note from a database.
 ---
 ```

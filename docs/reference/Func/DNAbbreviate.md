@@ -1,4 +1,4 @@
-##### Function : Distinguished Name
+##### Function Group : Distinguished Name
 ##### DNAbbreviate - Abbreviates a canonical distinguished name.
 ---
 ```

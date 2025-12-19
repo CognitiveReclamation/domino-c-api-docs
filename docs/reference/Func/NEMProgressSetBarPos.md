@@ -1,4 +1,4 @@
-##### Function : Progress
+##### Function Group : Progress
 ##### NEMProgressSetBarPos
 
 ---

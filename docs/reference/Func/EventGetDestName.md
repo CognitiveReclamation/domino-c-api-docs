@@ -1,4 +1,4 @@
-##### Function : Events
+##### Function Group : Events
 ##### EventGetDestName - Retrieve the user or database name associated with an event.
 ---
 ```

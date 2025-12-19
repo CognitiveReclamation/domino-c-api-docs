@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### DXLCreateImporter - Create DXL importer
 ---
 ```

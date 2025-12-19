@@ -1,4 +1,4 @@
-##### Function : Events
+##### Function Group : Events
 ##### EventQueueAlloc - Create an event queue.
 ---
 ```

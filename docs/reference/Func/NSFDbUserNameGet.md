@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbUserNameGet - Get the user name of the user who is accessing the specified database.
 ---
 ```

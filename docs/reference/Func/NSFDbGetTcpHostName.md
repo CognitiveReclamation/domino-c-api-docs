@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetTcpHostName - Get the TCP/IP host and domain name.
 ---
 ```

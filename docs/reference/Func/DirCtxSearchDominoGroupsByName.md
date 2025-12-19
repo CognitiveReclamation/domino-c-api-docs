@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxSearchDominoGroupsByName - Search for one or more groups which match the given name. 
 ---
 ```

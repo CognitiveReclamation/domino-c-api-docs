@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteGetInfo - Gets specified value from in-memory note header.
 ---
 ```

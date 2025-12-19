@@ -1,4 +1,4 @@
-##### Function : OS Environment Variables
+##### Function Group : OS Environment Variables
 ##### OSGetEnvironmentSeqNo - Returns a sequence number that represents the number of times any environment variable has been changed.
 ---
 ```

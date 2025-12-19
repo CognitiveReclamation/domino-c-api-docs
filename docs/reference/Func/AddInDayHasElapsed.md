@@ -1,4 +1,4 @@
-##### Function : AddIn
+##### Function Group : AddIn
 ##### AddInDayHasElapsed - Return TRUE once a day.
 ---
 ```

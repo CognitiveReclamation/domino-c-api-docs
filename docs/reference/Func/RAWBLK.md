@@ -1,4 +1,4 @@
-##### Function : Miscellaneous
+##### Function Group : Miscellaneous
 ##### RAWBLK - Return the "raw" error status code value.
 ---
 ```

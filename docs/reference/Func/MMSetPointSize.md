@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMSetPointSize - set Conversion Controls 'point size' setting
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Error Handling
+##### Function Group : Error Handling
 ##### ERR - Mask off flag bits from STATUS value.
 ---
 ```

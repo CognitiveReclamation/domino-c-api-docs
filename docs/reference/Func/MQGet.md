@@ -1,4 +1,4 @@
-##### Function : Message Queues
+##### Function Group : Message Queues
 ##### MQGet - Read and dequeue a message from a message queue.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Main Routines
+##### Function Group : Main Routines
 ##### NotesInitExtended - Domino or Notes runtime initialization routine
 ---
 ```

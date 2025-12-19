@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbDeleteNotes - Deletes all notes in an ID table from a database.
 ---
 ```

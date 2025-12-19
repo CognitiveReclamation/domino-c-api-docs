@@ -1,4 +1,4 @@
-##### Function : Dynamic Array
+##### Function Group : Dynamic Array
 ##### OSDArrayAlloc - Create a dynamic array.
 ---
 ```

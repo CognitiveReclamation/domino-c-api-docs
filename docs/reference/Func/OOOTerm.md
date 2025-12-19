@@ -1,4 +1,4 @@
-##### Function : OOO
+##### Function Group : OOO
 ##### OOOTerm - This function cleans up global memory used for caching of some internal information.
 ---
 ```

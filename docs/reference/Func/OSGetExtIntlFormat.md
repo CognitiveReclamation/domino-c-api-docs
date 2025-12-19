@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### OSGetExtIntlFormat - Get international format extended.
 ---
 ```

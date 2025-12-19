@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLGetHistory - Return handle to buffer containing change history strings
 ---
 ```

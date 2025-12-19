@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_isarith - Tests if a character is an arithmetic operator (+, -, =, etc.).
 ---
 ```

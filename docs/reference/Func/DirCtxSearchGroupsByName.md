@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxSearchGroupsByName - Search for one or more groups which match the given name. 
 ---
 ```

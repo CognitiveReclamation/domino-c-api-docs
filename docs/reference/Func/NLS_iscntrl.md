@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_iscntrl - Tests if a character is a control character.
 ---
 ```

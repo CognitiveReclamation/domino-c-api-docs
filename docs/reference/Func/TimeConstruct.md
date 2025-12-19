@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeConstruct - Constructs a TIMEDATE from its two components.
 ---
 ```

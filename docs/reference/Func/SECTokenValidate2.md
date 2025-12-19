@@ -1,4 +1,4 @@
-##### Function : SSO
+##### Function Group : SSO
 ##### SECTokenValidate2 - Validate an SSO token
 ---
 ```

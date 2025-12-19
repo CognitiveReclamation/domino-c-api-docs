@@ -1,4 +1,4 @@
-##### Function : Address Book
+##### Function Group : Address Book
 ##### NAMELocateItem - Locate an item value in a record in a look up buffer
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetColor - Sets the FONTID's Color byte to the color specified in the colorid argument.
 ---
 ```

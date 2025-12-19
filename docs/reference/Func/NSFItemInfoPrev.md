@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemInfoPrev - Get information about the previous item in a note.
 ---
 ```

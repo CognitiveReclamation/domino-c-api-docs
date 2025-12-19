@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCollectionNthEntry - Find the Nth entry in the hCollection collection.
 ---
 ```

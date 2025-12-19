@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetObjectStoreID - Get the replica ID of a Note Object Store.
 ---
 ```

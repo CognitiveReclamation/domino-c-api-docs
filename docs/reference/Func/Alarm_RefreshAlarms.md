@@ -1,4 +1,4 @@
-##### Function : Alarms
+##### Function Group : Alarms
 ##### Alarm_RefreshAlarms - Refresh the Alarms list.
 ---
 ```

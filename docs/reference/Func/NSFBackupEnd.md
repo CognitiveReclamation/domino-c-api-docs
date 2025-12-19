@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupEnd - Deallocate the backup context.
 ---
 ```

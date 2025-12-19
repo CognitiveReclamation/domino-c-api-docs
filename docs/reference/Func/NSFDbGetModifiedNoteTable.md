@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbGetModifiedNoteTable - Get ID Table of notes modified during a time span.
 ---
 ```

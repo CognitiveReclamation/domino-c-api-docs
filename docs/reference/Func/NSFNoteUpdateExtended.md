@@ -1,4 +1,4 @@
-##### Function : Note
+##### Function Group : Note
 ##### NSFNoteUpdateExtended - Write in-memory note to on-disk database.
 ---
 ```

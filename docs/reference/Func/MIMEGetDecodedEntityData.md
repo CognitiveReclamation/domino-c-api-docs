@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MIMEGetDecodedEntityData - get decoded body of input MIME entity.
 ---
 ```

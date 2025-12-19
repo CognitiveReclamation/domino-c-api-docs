@@ -1,4 +1,4 @@
-##### Function : User
+##### Function Group : User
 ##### SECKFMUserInfo - Get current Username and/or License ID.
 ---
 ```

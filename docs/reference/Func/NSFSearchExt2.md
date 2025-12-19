@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFSearchExt2 - Uses an associated timer to control the duration of the database search operation.
 ---
 ```

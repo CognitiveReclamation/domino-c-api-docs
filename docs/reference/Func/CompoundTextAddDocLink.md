@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextAddDocLink - Inserts a DocLink in a CompoundText context
 ---
 ```

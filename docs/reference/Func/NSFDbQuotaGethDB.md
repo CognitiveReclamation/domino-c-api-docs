@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbQuotaGethDB - Return the database quota given a database handle.
 ---
 ```

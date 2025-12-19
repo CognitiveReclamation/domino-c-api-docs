@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFItemDefExtLock - Locks the contents of the extended version of the Item Definition Table.
 ---
 ```

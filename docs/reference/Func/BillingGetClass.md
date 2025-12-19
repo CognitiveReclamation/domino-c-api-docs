@@ -1,4 +1,4 @@
-##### Function : Billing
+##### Function Group : Billing
 ##### BillingGetClass - Gets the active Billing Class mask
 ---
 ```

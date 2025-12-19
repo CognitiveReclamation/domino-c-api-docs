@@ -1,4 +1,4 @@
-##### Function : XML
+##### Function Group : XML
 ##### XSLTCreateTransform - Create an XSLT Transform Handle.
 ---
 ```

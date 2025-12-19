@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFItemModifyValue - Modify the value of an item in an opened note.
 ---
 ```

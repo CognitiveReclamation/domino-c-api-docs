@@ -1,4 +1,4 @@
-##### Function : OS Memory
+##### Function Group : OS Memory
 ##### OSMemAlloc - Allocate a block of memory from the Domino or Notes system.
 ---
 ```

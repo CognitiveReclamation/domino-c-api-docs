@@ -1,4 +1,4 @@
-##### Function : ID vault
+##### Function Group : ID vault
 ##### SECidfPut - Upload the ID file contents to the vault.
 ---
 ```

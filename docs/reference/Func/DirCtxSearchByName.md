@@ -1,4 +1,4 @@
-##### Function : Dir
+##### Function Group : Dir
 ##### DirCtxSearchByName - Search for one or more directory entries by name. 
 ---
 ```

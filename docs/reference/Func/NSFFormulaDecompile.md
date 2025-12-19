@@ -1,4 +1,4 @@
-##### Function : Formula
+##### Function Group : Formula
 ##### NSFFormulaDecompile - Decompiles a formula from binary form into text form.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_count_values_len - Count the number of berval structures.
 ---
 ```

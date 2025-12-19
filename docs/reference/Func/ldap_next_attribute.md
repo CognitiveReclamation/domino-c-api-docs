@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_next_attribute - Get the next of the attribute types returned with an entry.
 ---
 ```

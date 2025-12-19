@@ -1,4 +1,4 @@
-##### Function : IDs
+##### Function Group : IDs
 ##### SECKFMSwitchToIDFile - Switch to a new ID.
 ---
 ```

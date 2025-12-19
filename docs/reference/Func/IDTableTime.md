@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableTime - Returns the TIMEDATE structure that is stored in an ID Table.
 ---
 ```

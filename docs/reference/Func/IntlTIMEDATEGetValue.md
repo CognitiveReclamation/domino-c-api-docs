@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### IntlTIMEDATEGetValue - Get AMStringProperty or PMStringProperty value set.
 ---
 ```

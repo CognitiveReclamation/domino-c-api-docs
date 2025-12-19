@@ -1,4 +1,4 @@
-##### Function : Miscellaneous
+##### Function Group : Miscellaneous
 ##### ERROR_DISPLAYED - Indicate whether the STS_DISPLAYED bit is set.
 ---
 ```

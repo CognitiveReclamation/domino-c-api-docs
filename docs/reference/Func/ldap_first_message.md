@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_first_message - Get the first message in the list of messages.
 ---
 ```

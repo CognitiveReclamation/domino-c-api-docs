@@ -1,4 +1,4 @@
-##### Function : OLE
+##### Function Group : OLE
 ##### NSFNoteOLEGetAssociateFileOnObject - Get a specified associated attachment ($FILE) on an OLE object.
 ---
 ```

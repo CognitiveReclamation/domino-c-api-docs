@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### NSFMimePartCloseStream - Flush a MIME part context's data to a MIME part item and release all memory associated with the MIME part context.
 ---
 ```

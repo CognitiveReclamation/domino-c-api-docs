@@ -1,4 +1,4 @@
-##### Function : Statistics Reporting
+##### Function Group : Statistics Reporting
 ##### StatQuery - Returns all statistics in a formatted statistics buffer.
 ---
 ```

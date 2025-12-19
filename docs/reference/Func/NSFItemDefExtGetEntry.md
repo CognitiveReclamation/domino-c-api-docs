@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFItemDefExtGetEntry - Get an item entry from the extended version of the database's Item Definition Table.
 
 ---

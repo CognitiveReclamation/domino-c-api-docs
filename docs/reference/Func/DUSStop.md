@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSStop - Notifies the DUS that this is the end of this DUS session.
 ---
 ```

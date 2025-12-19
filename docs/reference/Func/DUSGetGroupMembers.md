@@ -1,4 +1,4 @@
-##### Function : Domino Upgrade Services
+##### Function Group : Domino Upgrade Services
 ##### DUSGetGroupMembers - Returns membership information about the group.
 ---
 ```

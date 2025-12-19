@@ -1,4 +1,4 @@
-##### Function : Time
+##### Function Group : Time
 ##### TimeDateEqual - Returns whether two TIMEDATE values are equal.
 ---
 ```

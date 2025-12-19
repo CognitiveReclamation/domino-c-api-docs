@@ -1,4 +1,4 @@
-##### Function : MIME
+##### Function Group : MIME
 ##### MMCreateConvControls - create a Conversion Controls context.
 ---
 ```

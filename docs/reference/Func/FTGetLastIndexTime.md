@@ -1,4 +1,4 @@
-##### Function : Full Text Search
+##### Function Group : Full Text Search
 ##### FTGetLastIndexTime - Returns the last time a database was full text indexed.
 ---
 ```

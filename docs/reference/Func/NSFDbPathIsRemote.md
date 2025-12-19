@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbPathIsRemote - Determine whether a database is remote or local based on its path.
 ---
 ```

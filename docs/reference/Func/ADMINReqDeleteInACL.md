@@ -1,4 +1,4 @@
-##### Function : Administration Process
+##### Function Group : Administration Process
 ##### ADMINReqDeleteInACL - Create a "Delete in Access Control List" request.
 ---
 ```

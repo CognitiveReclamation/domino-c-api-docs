@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLSetAdminServer - Change the ACL administration server
 ---
 ```

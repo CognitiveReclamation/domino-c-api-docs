@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontClearExtrude - Turns off the EXTRUDE attribute in the specified FONTID.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFBackupEndApplyChangeInfo - End application of the backup change information.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Font
+##### Function Group : Font
 ##### FontSetShadow - Turns on the SHADOW attribute in the specified FONTID.
 ---
 ```

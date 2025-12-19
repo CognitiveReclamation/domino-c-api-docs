@@ -1,4 +1,4 @@
-##### Function : Message Queues
+##### Function Group : Message Queues
 ##### MQPutQuitMsg - Adds a QUIT message to the message queue.
 ---
 ```

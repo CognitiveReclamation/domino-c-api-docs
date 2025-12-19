@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDDestroyTable - Free all memory associated with an ID Table.
 ---
 ```

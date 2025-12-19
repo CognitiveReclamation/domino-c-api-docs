@@ -1,4 +1,4 @@
-##### Function : Database
+##### Function Group : Database
 ##### NSFDbCompactExtendedExt2 - Compresses a local Domino database.
 ---
 ```

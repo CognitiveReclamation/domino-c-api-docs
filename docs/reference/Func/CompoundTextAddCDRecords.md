@@ -1,4 +1,4 @@
-##### Function : Compound Text
+##### Function Group : Compound Text
 ##### CompoundTextAddCDRecords - Add CD records to an existing CompoundText context.
 ---
 ```

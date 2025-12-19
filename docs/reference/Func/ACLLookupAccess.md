@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLLookupAccess - Returns ACL information for the specified names.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Text List Manipulation
+##### Function Group : Text List Manipulation
 ##### ListGetSize - Returns the size of a text list.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : 
+##### Function Group : 
 ##### NSFPathsAreSame - Routine to see if   paths are the same
 ---
 ```

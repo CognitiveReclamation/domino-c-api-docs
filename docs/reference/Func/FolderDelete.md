@@ -1,4 +1,4 @@
-##### Function : Folders
+##### Function Group : Folders
 ##### FolderDelete - Deletes a folder.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : OS File
+##### Function Group : OS File
 ##### OSPathNetConstruct - Given port, server, and filename, create full path.
 ---
 ```

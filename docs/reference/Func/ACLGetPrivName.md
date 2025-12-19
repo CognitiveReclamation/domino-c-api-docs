@@ -1,4 +1,4 @@
-##### Function : Access Control List
+##### Function Group : Access Control List
 ##### ACLGetPrivName - Given a privilege number, get the privilege name.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : Character Manipulation
+##### Function Group : Character Manipulation
 ##### NLS_ispunct - Tests if a character is a punctuation character.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : LDAP
+##### Function Group : LDAP
 ##### ldap_parse_sasl_bind_result - Extract information from LDAP results.
 ---
 ```

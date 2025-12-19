@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemSetTime - Append an Item of TYPE_TIME to a note.
 ---
 ```

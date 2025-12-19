@@ -1,4 +1,4 @@
-##### Function : Profile Document
+##### Function Group : Profile Document
 ##### NSFProfileSetField - Set the value of a field in a profile document.
 ---
 ```

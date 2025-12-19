@@ -1,4 +1,4 @@
-##### Function : Item (Field)
+##### Function Group : Item (Field)
 ##### NSFItemQuery - Given BLOCKID of item, get all item and value info.
 ---
 ```

@@ -1,4 +1,4 @@
-##### Function : ID Table
+##### Function Group : ID Table
 ##### IDTableIntersect - Returns the ID's that are common to two ID Tables.
 ---
 ```

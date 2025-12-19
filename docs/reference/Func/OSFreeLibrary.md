@@ -1,4 +1,4 @@
-##### Function : OS Library
+##### Function Group : OS Library
 ##### OSFreeLibrary - Free a library module that was previously loaded
 ---
 ```

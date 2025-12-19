@@ -1,4 +1,4 @@
-##### Function : ID
+##### Function Group : ID
 ##### IDInsertRange - Inserts a DWORD Range of IDs into an ID table. 
 ---
 ```

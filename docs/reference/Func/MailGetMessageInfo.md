@@ -1,4 +1,4 @@
-##### Function : Mail Gateway
+##### Function Group : Mail Gateway
 ##### MailGetMessageInfo - Returns information about a message in a message list.
 ---
 ```

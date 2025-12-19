@@ -1,4 +1,4 @@
-##### Function : Dynamic Array
+##### Function Group : Dynamic Array
 ##### OSDArraySetFreeSizes - Modify allocation rules for dynamic array.
 ---
 ```

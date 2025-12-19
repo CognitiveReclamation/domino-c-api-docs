@@ -1,4 +1,4 @@
-##### Function : Backup
+##### Function Group : Backup
 ##### NSFRecoverDatabasesWithCallback - Recover specified databases with a callback routine.
 ---
 ```
