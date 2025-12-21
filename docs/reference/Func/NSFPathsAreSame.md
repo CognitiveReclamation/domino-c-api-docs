@@ -1,4 +1,4 @@
-##### Function Group : Database
+##### Function Group : OS File
 ##### NSFPathsAreSame - Routine to see if   paths are the same
 ---
 ```
